@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## 5 pedidos para a IA revisar sua peça
+Cinco prompts prontos para usar a IA como segunda leitura: português, pedido × fundamento, fatos × pedidos, juiz cético e tabela de citações.
+👉 [Abrir o material](01-5-prompts-revisao-da-peca.md)
+
 ## Jurisprudência inventada por IA chegou ao CNJ
 Prompt e checklist para conferir cada citação no site oficial do tribunal antes de protocolar, com a pesquisa na web do Claude.
 👉 [Abrir o material](03-conferencia-de-citacoes-com-claude.md)
