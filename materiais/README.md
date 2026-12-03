@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## O juiz usou IA? 4 limites do CNJ
+Checklist do advogado para ler e atacar uma decisão no tempo da IA: vedações e responsabilidade do magistrado na Res. CNJ 615/2025, fundamentação genérica (CPC, art. 489, § 1º) e embargos de declaração.
+👉 [Abrir o material](18-checklist-decisao-com-ia-res-615.md)
+
 ## 5 pedidos para a IA revisar sua peça
 Cinco prompts prontos para usar a IA como segunda leitura: português, pedido × fundamento, fatos × pedidos, juiz cético e tabela de citações.
 👉 [Abrir o material](01-5-prompts-revisao-da-peca.md)

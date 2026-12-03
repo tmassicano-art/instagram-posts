@@ -1,0 +1,108 @@
+<!doctype html><html lang="pt-br"><head><meta charset="utf-8"><title>O juiz usou IA? Checklist do advogado</title><style>
+@page{size:A4;margin:16mm 15mm 20mm}
+@page:first{margin-top:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0;background:#fff}
+body{font-family:"Segoe UI",Arial,sans-serif;color:#1d2a3f;font-size:10.5pt;line-height:1.5}
+.capa{background:linear-gradient(135deg,#061226 0%,#0b2350 60%,#123a7a 100%);color:#fff;
+  margin:0 -15mm 18px;padding:15mm 15mm 12mm;display:flex;gap:22px;align-items:center;position:relative}
+.capa .txt{flex:1}
+.kick{font-size:8.5pt;letter-spacing:2.2px;text-transform:uppercase;color:#7fb6ff;font-weight:700}
+.capa h1{font-size:25pt;line-height:1.08;margin:8px 0 8px;font-weight:900;letter-spacing:-.3px}
+.capa .sub{font-size:11.5pt;color:#c9dcff;margin:0}
+.capa .foto{width:118px;height:148px;border-radius:12px;background-size:cover;background-position:center 20%;
+  border:3px solid #3d8bff;flex:none;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.capa .barra{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#3d8bff,#7fb6ff)}
+.meta{display:flex;gap:18px;margin:0 0 14px}
+.meta .bloco{flex:1;background:#f3f7fe;border:1px solid #dbe6fa;border-radius:10px;padding:10px 14px}
+.meta .rot{font-size:7.5pt;letter-spacing:1.6px;text-transform:uppercase;color:#2f6fe0;font-weight:800;margin-bottom:6px}
+.chip{display:inline-block;background:#fff;border:1px solid #b9cff5;color:#0b2350;border-radius:20px;
+  padding:2px 10px;margin:0 5px 5px 0;font-size:8.5pt;font-weight:600}
+.sum{margin:0;padding:0;list-style:none;counter-reset:s}
+.sum li{font-size:9pt;margin:0 0 3px;color:#24365a}
+.sum li b{color:#2f6fe0;margin-right:6px}
+h2{font-size:14pt;color:#0b2350;margin:20px 0 8px;padding-bottom:5px;border-bottom:2px solid #e2ebfb;
+  display:flex;align-items:center;gap:10px;break-after:avoid;page-break-after:avoid}
+h2 .n{background:#2f6fe0;color:#fff;border-radius:8px;min-width:28px;height:28px;display:inline-flex;
+  align-items:center;justify-content:center;font-size:11pt;font-weight:900}
+h3{font-size:11pt;color:#2f6fe0;margin:14px 0 4px;break-after:avoid}
+p{margin:6px 0}
+ul,ol{margin:6px 0 8px;padding-left:20px}
+li{margin:0 0 4px}
+strong{color:#0b2350}
+a{color:#2f6fe0;text-decoration:none;word-break:break-all}
+.call{border-radius:10px;padding:10px 14px 10px 50px;margin:10px 0;position:relative;break-inside:avoid}
+.call .ic{position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:12pt}
+.call .lb{font-size:7.5pt;letter-spacing:1.5px;text-transform:uppercase;font-weight:800;margin-bottom:2px}
+.fund{background:#eef4ff;border-left:4px solid #2f6fe0}.fund .ic{background:#2f6fe0}.fund .lb{color:#2f6fe0}
+.alerta{background:#fff4ec;border-left:4px solid #e2701d}.alerta .ic{background:#e2701d}.alerta .lb{color:#c25a10}
+.dica{background:#ecf9f1;border-left:4px solid #1f9d55}.dica .ic{background:#1f9d55}.dica .lb{color:#1a8048}
+.ex{background:#f4f1fd;border-left:4px solid #6d4fd6}.ex .ic{background:#6d4fd6}.ex .lb{color:#5a3ec0}
+.quote{border-left:4px solid #b9cff5;background:#f7f9fd;padding:8px 14px;margin:10px 0;font-style:italic;color:#33466b}
+.prompt{background:#0b1830;border-radius:10px;margin:10px 0 12px;break-inside:avoid;overflow:hidden}
+.prompt .lb{background:#16305e;color:#9cc4ff;font-size:7.5pt;letter-spacing:1.6px;font-weight:800;padding:6px 14px;
+  text-transform:uppercase}
+.prompt pre{margin:0;padding:10px 14px 12px;color:#e3ecff;font-family:Consolas,"Cascadia Mono",monospace;
+  font-size:8.8pt;line-height:1.45;white-space:pre-wrap}
+ul.check{list-style:none;padding-left:0}
+ul.check li{position:relative;padding:5px 8px 5px 30px;margin:0 0 4px;background:#f7f9fd;border-radius:6px;break-inside:avoid}
+ul.check li:before{content:"";position:absolute;left:9px;top:8px;width:12px;height:12px;border:2px solid #2f6fe0;border-radius:3px;background:#fff}
+ol.passos{list-style:none;padding-left:0;counter-reset:p}
+ol.passos li{counter-increment:p;position:relative;padding:6px 10px 6px 42px;margin:0 0 6px;background:#f7f9fd;
+  border-radius:8px;break-inside:avoid}
+ol.passos li:before{content:counter(p);position:absolute;left:10px;top:6px;width:22px;height:22px;border-radius:6px;
+  background:#0b2350;color:#fff;font-weight:900;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:9.3pt;break-inside:avoid}
+th{background:#0b2350;color:#fff;text-align:left;padding:6px 9px;font-weight:700}
+td{padding:6px 9px;border-bottom:1px solid #e2ebfb;vertical-align:top}
+tr:nth-child(even) td{background:#f7f9fd}
+.fontes{font-size:8.5pt;color:#4a5b7c}
+.fontes li{margin-bottom:3px}
+.rodape{position:fixed;bottom:-12mm;left:0;right:0;font-size:7.5pt;color:#7d8daa;display:flex;justify-content:space-between;
+  border-top:1px solid #e2ebfb;padding-top:4px}
+.fim{margin-top:16px;background:#0b2350;color:#fff;border-radius:10px;padding:12px 16px;display:flex;
+  justify-content:space-between;align-items:center;break-inside:avoid}
+.fim b{color:#7fb6ff}
+.fim .s{font-size:8.5pt;color:#c9dcff}
+.kitcapa{min-height:250mm;display:flex;flex-direction:column}
+.quebra{break-before:page;page-break-before:always}
+</style></head><body><div class="rodape"><span>Thiago Massicano · Advogado · @thiago.massicano</span><span>Material informativo, sem caráter de consultoria</span></div><div class="capa"><div class="txt"><div class="kick">@thiago.massicano · IA na advocacia</div><h1>O juiz usou IA? Checklist do advogado</h1><p class="sub">Como ler, conferir e atacar uma decisão no tempo da IA, com base na Res. CNJ 615/2025</p></div><div class="foto" style="background-image:url('file:///C:/Users/Dr.Thiago/OneDrive/Instagram%20-%20IA%20na%20Advocacia/Fotos/02-retrato-sentado-terno-cinza.jpg')"></div><div class="barra"></div></div><div class="meta"><div class="bloco"><div class="rot">Fundamentado em</div><span class="chip">Res. CNJ 615/2025, arts. 10, 19, 21, 32 e 33</span><span class="chip">CPC, arts. 489, § 1º, e 1.022</span></div><div class="bloco"><div class="rot">Neste material</div><ol class="sum"><li><b>01</b>Por que importa</li><li><b>02</b>1. Os 4 usos vedados (art. 10)</li><li><b>03</b>2. Checklist ao ler a decisão</li><li><b>04</b>3. Prompt para organizar a sua leitura (use com a decisão anonimizada)</li></ol></div></div><h2><span class="n">1</span>Por que importa</h2>
+<p>Desde a Resolução CNJ 615/2025, juízes e servidores podem usar IA generativa como apoio à gestão e à decisão. A norma também traça limites que protegem o seu cliente.</p>
+<div class="call fund"><div class="ic">§</div><div class="lb">Fundamento</div>A IA tem "caráter auxiliar e complementar", vedado o uso "como instrumento autônomo de tomada de decisões judiciais", e o magistrado "permanecerá integralmente responsável pelas decisões tomadas e pelas informações nelas contidas" (Res. CNJ 615/2025, art. 19, § 3º, II).</div>
+<table><tr><th>O que a norma diz</th><th>Onde está</th></tr><tr><td>4 usos vedados ao Judiciário (sem revisão humana; prever crime por perfil; ranquear pessoas; reconhecer emoções)</td><td>art. 10, I a IV</td></tr><tr><td>Mencionar a IA na decisão é opcional; o registro automático no sistema do tribunal é devido</td><td>art. 19, § 6º</td></tr><tr><td>O PJe que usa IA deve mostrar, na tela principal, os modelos em uso, a versão e o registro no Sinapses</td><td>art. 21</td></tr><tr><td>A IA não pode restringir nem substituir a autoridade final de quem decide</td><td>art. 32, parágrafo único</td></tr><tr><td>Quem usa o serviço deve ser informado do uso de IA, em linguagem simples</td><td>art. 33</td></tr><tr><td>Indício de violação a direitos fundamentais: a OAB pode acessar avaliações de impacto e peticionar ao Comitê</td><td>art. 5º, § 3º</td></tr></table>
+<h2><span class="n">2</span>1. Os 4 usos vedados (art. 10)</h2>
+<ul class="check">
+<li>Solução que não permite revisão humana ou que gera dependência absoluta do resultado (inciso I)</li>
+<li>Valorar traços da personalidade ou comportamento para prever crime ou reiteração delitiva na fundamentação (inciso II)</li>
+<li>Classificar ou ranquear pessoas para avaliar a plausibilidade de direitos, mérito ou testemunho (inciso III)</li>
+<li>Identificação biométrica para reconhecimento de emoções (inciso IV)</li>
+</ul>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Atenção</div>A resolução também classifica como alto risco, por exemplo, a valoração de provas e os juízos conclusivos sobre a aplicação da norma ao caso concreto (Anexo, AR2 e AR4). Produzir texto de apoio é baixo risco, desde que a versão final seja do magistrado (Anexo, BR4).</div>
+<h2><span class="n">3</span>2. Checklist ao ler a decisão</h2>
+<ul class="check">
+<li>O fundamento serviria para justificar qualquer outra decisão? (CPC, art. 489, § 1º, III)</li>
+<li>A decisão só parafraseia a norma ou o precedente, sem ligar ao caso? (art. 489, § 1º, I e V)</li>
+<li>Todos os argumentos capazes de mudar a conclusão foram enfrentados? (art. 489, § 1º, IV)</li>
+<li>Há fato, citação ou precedente que não existe nos autos ou na fonte oficial? Confira cada um.</li>
+<li>Há avaliação de risco baseada em perfil, traço pessoal ou estatística sobre a pessoa? (Res. 615, art. 10, II)</li>
+<li>Prazo dos embargos anotado (5 dias, CPC, art. 1.023)</li>
+</ul>
+<div class="call dica"><div class="ic">✓</div><div class="lb">Na prática</div>Decisão omissa é decisão que incorre em qualquer das condutas do art. 489, § 1º (CPC, art. 1.022, parágrafo único, II). O caminho técnico é apontar o vício de fundamentação nos embargos ou no recurso, com a página e o trecho.</div>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Erro comum</div>Escrever "a decisão foi feita por IA" sem prova. A menção ao uso de IA é faculdade do juiz (art. 19, § 6º). O que se ataca é o vício concreto: generalidade, omissão, erro material, uso vedado.</div>
+<h2><span class="n">4</span>3. Prompt para organizar a sua leitura (use com a decisão anonimizada)</h2>
+<div class="prompt"><div class="lb">Prompt · mapa da fundamentação</div><pre>Leia a decisão abaixo (dados das partes removidos). Monte uma tabela com:
+1) cada argumento da parte que eu indicar; 2) o trecho da decisão que responde a ele, com o parágrafo; 3) &quot;enfrentado&quot; ou &quot;não enfrentado&quot;.
+Depois, liste frases da fundamentação que serviriam para qualquer outro processo.
+Não invente trechos: se não encontrar, escreva &quot;não localizado&quot;.
+[Argumentos da parte: ...]
+[Decisão: ...]</pre></div>
+<p>Confira cada linha da tabela no texto original antes de usar.</p>
+<div class="call ex"><div class="ic">→</div><div class="lb">Exemplo</div>(fictício) a decisão nega a liminar dizendo que "não estão presentes os requisitos legais", sem citar nenhum fato dos autos. O advogado aponta, em embargos, que a fundamentação se presta a qualquer decisão (art. 489, § 1º, III) e que o argumento do perigo da demora (fls. 12) não foi enfrentado (art. 489, § 1º, IV).</div>
+<h2>Fontes</h2><div class="fontes">
+<!--fontes-->
+<ul>
+<li>Resolução CNJ nº 615, de 11/03/2025 (texto compilado, conferido em 03/12/2026): <a href="https://atos.cnj.jus.br/atos/detalhar/6001">https://atos.cnj.jus.br/atos/detalhar/6001</a></li>
+<li>Código de Processo Civil, arts. 489, 1.022 e 1.023 (Planalto, conferidos em 03/12/2026): <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm">https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm</a></li>
+</ul>
+<p>Material informativo, sem caráter de consultoria. Thiago Massicano · Advogado · @thiago.massicano</p></div><div class="fim"><div><b>Gostou?</b> Salve este PDF e compartilhe com um colega.<div class="s">Mais conteúdo prático de IA na advocacia em @thiago.massicano</div></div><div class="s">Material informativo,<br>sem caráter de consultoria.</div></div></body></html>
