@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## O ChatGPT dentro do Word
+Guia do advogado: como instalar o complemento oficial, 5 pedidos para usar na peça sem copiar e colar e os cuidados de sigilo (Estatuto da OAB, art. 32; LGPD, art. 46).
+👉 [Abrir o material](20-chatgpt-no-word-guia.md)
+
 ## O juiz usou IA? 4 limites do CNJ
 Checklist do advogado para ler e atacar uma decisão no tempo da IA: vedações e responsabilidade do magistrado na Res. CNJ 615/2025, fundamentação genérica (CPC, art. 489, § 1º) e embargos de declaração.
 👉 [Abrir o material](18-checklist-decisao-com-ia-res-615.md)
