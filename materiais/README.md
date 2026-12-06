@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## 3 em 4 já usam IA todo dia. O seu escritório tem regra?
+Modelo de política de IA do escritório em 1 página, pronto para adaptar, com os fundamentos (Estatuto da OAB, art. 32; LGPD, arts. 37 e 46) e o checklist de implantação.
+👉 [Abrir o material](22-politica-de-ia-do-escritorio.md)
+
 ## O ChatGPT dentro do Word
 Guia do advogado: como instalar o complemento oficial, 5 pedidos para usar na peça sem copiar e colar e os cuidados de sigilo (Estatuto da OAB, art. 32; LGPD, art. 46).
 👉 [Abrir o material](20-chatgpt-no-word-guia.md)
