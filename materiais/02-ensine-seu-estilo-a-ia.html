@@ -1,0 +1,118 @@
+<!doctype html><html lang="pt-br"><head><meta name="viewport" content="width=device-width,initial-scale=1"><meta charset="utf-8"><title>Ensine o seu estilo à IA</title><style>
+@page{size:A4;margin:16mm 15mm 20mm}
+@page:first{margin-top:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0;background:#fff}
+body{font-family:"Segoe UI",Arial,sans-serif;color:#1d2a3f;font-size:10.5pt;line-height:1.5}
+.capa{background:linear-gradient(135deg,#061226 0%,#0b2350 60%,#123a7a 100%);color:#fff;
+  margin:0 -15mm 18px;padding:15mm 15mm 12mm;display:flex;gap:22px;align-items:center;position:relative}
+.capa .txt{flex:1}
+.kick{font-size:8.5pt;letter-spacing:2.2px;text-transform:uppercase;color:#7fb6ff;font-weight:700}
+.capa h1{font-size:25pt;line-height:1.08;margin:8px 0 8px;font-weight:900;letter-spacing:-.3px}
+.capa .sub{font-size:11.5pt;color:#c9dcff;margin:0}
+.capa .foto{width:118px;height:148px;border-radius:12px;background-size:cover;background-position:center 20%;
+  border:3px solid #3d8bff;flex:none;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.capa .barra{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#3d8bff,#7fb6ff)}
+.meta{display:flex;gap:18px;margin:0 0 14px}
+.meta .bloco{flex:1;background:#f3f7fe;border:1px solid #dbe6fa;border-radius:10px;padding:10px 14px}
+.meta .rot{font-size:7.5pt;letter-spacing:1.6px;text-transform:uppercase;color:#2f6fe0;font-weight:800;margin-bottom:6px}
+.chip{display:inline-block;background:#fff;border:1px solid #b9cff5;color:#0b2350;border-radius:20px;
+  padding:2px 10px;margin:0 5px 5px 0;font-size:8.5pt;font-weight:600}
+.sum{margin:0;padding:0;list-style:none;counter-reset:s}
+.sum li{font-size:9pt;margin:0 0 3px;color:#24365a}
+.sum li b{color:#2f6fe0;margin-right:6px}
+h2{font-size:14pt;color:#0b2350;margin:20px 0 8px;padding-bottom:5px;border-bottom:2px solid #e2ebfb;
+  display:flex;align-items:center;gap:10px;break-after:avoid;page-break-after:avoid}
+h2 .n{background:#2f6fe0;color:#fff;border-radius:8px;min-width:28px;height:28px;display:inline-flex;
+  align-items:center;justify-content:center;font-size:11pt;font-weight:900}
+h3{font-size:11pt;color:#2f6fe0;margin:14px 0 4px;break-after:avoid}
+p{margin:6px 0}
+ul,ol{margin:6px 0 8px;padding-left:20px}
+li{margin:0 0 4px}
+strong{color:#0b2350}
+a{color:#2f6fe0;text-decoration:none;word-break:break-all}
+.call{border-radius:10px;padding:10px 14px 10px 50px;margin:10px 0;position:relative;break-inside:avoid}
+.call .ic{position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:12pt}
+.call .lb{font-size:7.5pt;letter-spacing:1.5px;text-transform:uppercase;font-weight:800;margin-bottom:2px}
+.fund{background:#eef4ff;border-left:4px solid #2f6fe0}.fund .ic{background:#2f6fe0}.fund .lb{color:#2f6fe0}
+.alerta{background:#fff4ec;border-left:4px solid #e2701d}.alerta .ic{background:#e2701d}.alerta .lb{color:#c25a10}
+.dica{background:#ecf9f1;border-left:4px solid #1f9d55}.dica .ic{background:#1f9d55}.dica .lb{color:#1a8048}
+.ex{background:#f4f1fd;border-left:4px solid #6d4fd6}.ex .ic{background:#6d4fd6}.ex .lb{color:#5a3ec0}
+.quote{border-left:4px solid #b9cff5;background:#f7f9fd;padding:8px 14px;margin:10px 0;font-style:italic;color:#33466b}
+.prompt{background:#0b1830;border-radius:10px;margin:10px 0 12px;break-inside:avoid;overflow:hidden}
+.prompt .lb{background:#16305e;color:#9cc4ff;font-size:7.5pt;letter-spacing:1.6px;font-weight:800;padding:6px 14px;
+  text-transform:uppercase}
+.prompt pre{margin:0;padding:10px 14px 12px;color:#e3ecff;font-family:Consolas,"Cascadia Mono",monospace;
+  font-size:8.8pt;line-height:1.45;white-space:pre-wrap}
+ul.check{list-style:none;padding-left:0}
+ul.check li{position:relative;padding:5px 8px 5px 30px;margin:0 0 4px;background:#f7f9fd;border-radius:6px;break-inside:avoid}
+ul.check li:before{content:"";position:absolute;left:9px;top:8px;width:12px;height:12px;border:2px solid #2f6fe0;border-radius:3px;background:#fff}
+ol.passos{list-style:none;padding-left:0;counter-reset:p}
+ol.passos li{counter-increment:p;position:relative;padding:6px 10px 6px 42px;margin:0 0 6px;background:#f7f9fd;
+  border-radius:8px;break-inside:avoid}
+ol.passos li:before{content:counter(p);position:absolute;left:10px;top:6px;width:22px;height:22px;border-radius:6px;
+  background:#0b2350;color:#fff;font-weight:900;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:9.3pt;break-inside:avoid}
+th{background:#0b2350;color:#fff;text-align:left;padding:6px 9px;font-weight:700}
+td{padding:6px 9px;border-bottom:1px solid #e2ebfb;vertical-align:top}
+tr:nth-child(even) td{background:#f7f9fd}
+.fontes{font-size:8.5pt;color:#4a5b7c}
+.fontes li{margin-bottom:3px}
+.rodape{position:fixed;bottom:-12mm;left:0;right:0;font-size:7.5pt;color:#7d8daa;display:flex;justify-content:space-between;
+  border-top:1px solid #e2ebfb;padding-top:4px}
+.fim{margin-top:16px;background:#0b2350;color:#fff;border-radius:10px;padding:12px 16px;display:flex;
+  justify-content:space-between;align-items:center;break-inside:avoid}
+.fim b{color:#7fb6ff}
+.fim .s{font-size:8.5pt;color:#c9dcff}
+.kitcapa{min-height:250mm;display:flex;flex-direction:column}
+.quebra{break-before:page;page-break-before:always}
+</style></head><body><div class="rodape"><span>Thiago Massicano · Advogado · @thiago.massicano</span><span>Material informativo, sem caráter de consultoria</span></div><style>@media screen{body{max-width:820px;margin:0 auto;padding:0 14px 30px}.capa{margin:0 -14px 18px;padding:24px 18px 18px;flex-wrap:wrap}.capa h1{font-size:22pt}.meta{flex-direction:column}.rodape{display:none}table{display:block;overflow-x:auto}}</style><p style="margin:10px 0"><a href="index.html">&larr; Todos os materiais</a></p><div class="capa"><div class="txt"><div class="kick">@thiago.massicano · IA na advocacia</div><h1>Ensine o seu estilo à IA</h1><p class="sub">O método dos exemplos para a IA entregar um rascunho com a sua cara, sem expor nenhum cliente</p></div><div class="foto" style="background-image:url('file:///C:/Users/Dr.Thiago/OneDrive/Instagram%20-%20IA%20na%20Advocacia/Fotos/08-sueter-maos-no-queixo-sorrindo.jpg')"></div><div class="barra"></div></div><div class="meta"><div class="bloco"><div class="rot">Fundamentado em</div><span class="chip">LGPD (Lei 13.709/2018), arts. 12 e 46</span><span class="chip">Estatuto da OAB (Lei 8.906/1994), art. 32</span></div><div class="bloco"><div class="rot">Neste material</div><ol class="sum"><li><b>01</b>Por que importa</li><li><b>02</b>O método em 3 passos</li><li><b>03</b>Tabela de decisão</li></ol></div></div><h2><span class="n">1</span>Por que importa</h2>
+<div class="call fund"><div class="ic">§</div><div class="lb">Fundamento</div>"Os dados anonimizados não serão considerados dados pessoais para os fins desta Lei, salvo quando o processo de anonimização ao qual foram submetidos for revertido [...] ou quando, com esforços razoáveis, puder ser revertido" (LGPD, art. 12). E "o advogado é responsável pelos atos que, no exercício profissional, praticar com dolo ou culpa" (Estatuto da OAB, art. 32).</div>
+<p>Pedido solto gera texto genérico: a IA não conhece o seu tom, a ordem em que você argumenta nem o tamanho dos seus parágrafos. Quando você mostra 2 ou 3 trechos que já escreveu, ela passa a seguir esse padrão. O cuidado é um só: o exemplo é a sua peça antiga, e ela tem dados de cliente.</p>
+<table><tr><th>O risco</th><th>A base</th></tr><tr><td>Colar peça antiga com nome, CPF ou número do processo</td><td>LGPD, art. 46 (medidas de segurança contra acesso não autorizado)</td></tr><tr><td>"Anonimizar" trocando só o nome, mas deixando datas, valores e cidade que identificam</td><td>LGPD, art. 12 (se der para reverter, continua sendo dado pessoal)</td></tr><tr><td>Copiar o rascunho sem revisar</td><td>Estatuto, art. 32 (quem assina responde)</td></tr></table>
+<h2><span class="n">2</span>O método em 3 passos</h2>
+<p><strong>1. Separe e anonimize 3 trechos seus.</strong> Escolha trechos curtos (um parágrafo de fatos, um de fundamentação, um de pedidos) de peças que você assinou e de que gosta. Antes de colar, passe pelo checklist abaixo.</p>
+<ul class="check">
+<li>Troquei nomes por "Cliente A", "Empresa B", "Réu C"</li>
+<li>Apaguei CPF, CNPJ, RG, endereço, telefone e e-mail</li>
+<li>Tirei o número do processo, a vara e a comarca</li>
+<li>Troquei datas e valores exatos por "em data X" e "valor Y"</li>
+<li>Tirei detalhes que identificam sozinhos (profissão rara, cargo, cidade pequena, fato noticiado)</li>
+<li>Nada de processo em segredo de justiça, nem anonimizado</li>
+<li>Uso a IA em conta do escritório, com o treino com as conversas desligado</li>
+</ul>
+<p><strong>2. Cole como modelo de estilo.</strong></p>
+<div class="prompt"><div class="lb">Prompt · ensinar o estilo</div><pre>Vou te mostrar 3 trechos escritos por mim. Eles servem só de MODELO DE ESTILO:
+não use nenhum fato, nome ou argumento deles.
+
+Analise e me diga, em tópicos curtos:
+1. o tom (formal, direto, técnico...);
+2. o tamanho médio das frases e dos parágrafos;
+3. a ordem em que eu costumo argumentar;
+4. as expressões que eu uso e as que eu evito.
+
+Trecho 1 (fatos): ...
+Trecho 2 (fundamentação): ...
+Trecho 3 (pedidos): ...</pre></div>
+<p><strong>3. Peça o rascunho e revise tudo.</strong></p>
+<div class="prompt"><div class="lb">Prompt · rascunho no seu estilo</div><pre>Agora escreva um rascunho de [tipo de peça] no MESMO estilo que você descreveu,
+com estes fatos (já anonimizados): ...
+
+Regras:
+- não invente lei, súmula, julgado nem número de processo;
+- onde precisar de citação, escreva [CONFERIR CITAÇÃO];
+- marque com [DÚVIDA] tudo o que você deduziu sem estar nos fatos.</pre></div>
+<div class="call dica"><div class="ic">✓</div><div class="lb">Na prática</div>Salve a "descrição do estilo" que a IA devolveu no passo 2 num arquivo de texto. Nas próximas peças, cole só essa descrição: você não precisa colar os trechos de novo.</div>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Atenção</div>Os colchetes [CONFERIR CITAÇÃO] e [DÚVIDA] são marcas de revisão para você. Nenhum deles pode sobrar no texto final. Toda citação é conferida na fonte oficial antes de entrar na peça.</div>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Erro comum</div>Achar que trocar o nome do cliente basta. Data, valor e cidade juntos podem identificar a pessoa, e aí o dado continua sendo pessoal (LGPD, art. 12).</div>
+<h2><span class="n">3</span>Tabela de decisão</h2>
+<table><tr><th>Se acontecer...</th><th>Faça...</th></tr><tr><td>O rascunho copiou um argumento do seu exemplo</td><td>Reforce no pedido: "use os exemplos só como estilo" e apague o trecho</td></tr><tr><td>O texto ficou longo demais</td><td>Peça "frases de até 25 palavras, parágrafos de até 4 linhas"</td></tr><tr><td>Não há trecho seu que dê para anonimizar</td><td>Escreva 3 parágrafos curtos de exemplo, sem caso real</td></tr><tr><td>Apareceu citação que você não conhece</td><td>Retire até conferir no site oficial do tribunal ou no Planalto</td></tr></table>
+<div class="call ex"><div class="ic">→</div><div class="lb">Exemplo</div>(fictício) A advogada Ana separa um parágrafo de fatos de uma ação de cobrança antiga e troca "Padaria Bom Pão Ltda., de Itu, em 14/03/2024, R$ 18.300,00" por "Empresa B, em data X, valor Y". Cola os 3 trechos, salva a descrição do estilo e, na peça seguinte, recebe um rascunho no seu tom, com 2 marcas [CONFERIR CITAÇÃO] que ela resolve antes de assinar.</div>
+<h2>Fontes</h2><div class="fontes">
+<!--fontes-->
+<ul>
+<li>LGPD (Lei 13.709/2018), arts. 12 e 46: <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm">https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm</a></li>
+<li>Estatuto da Advocacia e da OAB (Lei 8.906/1994), art. 32: <a href="https://www.planalto.gov.br/ccivil_03/leis/l8906.htm#art32">https://www.planalto.gov.br/ccivil_03/leis/l8906.htm#art32</a></li>
+</ul>
+<p>Material informativo, sem caráter de consultoria.</p></div><div class="fim"><div><b>Gostou?</b> Salve este PDF e compartilhe com um colega.<div class="s">Mais conteúdo prático de IA na advocacia em @thiago.massicano</div></div><div class="s">Material informativo,<br>sem caráter de consultoria.</div></div></body></html>

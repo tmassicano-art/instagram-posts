@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## A IA escrevendo no seu estilo
+O método dos exemplos para a IA entregar um rascunho com a sua cara: 2 prompts prontos, checklist de anonimização e a tabela "se acontecer, faça" (LGPD, arts. 12 e 46; Estatuto da OAB, art. 32).
+👉 [Abrir o material](02-ensine-seu-estilo-a-ia.md)
+
 ## 3 em 4 já usam IA todo dia. O seu escritório tem regra?
 Modelo de política de IA do escritório em 1 página, pronto para adaptar, com os fundamentos (Estatuto da OAB, art. 32; LGPD, arts. 37 e 46) e o checklist de implantação.
 👉 [Abrir o material](22-politica-de-ia-do-escritorio.md)
