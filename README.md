@@ -24,3 +24,5 @@ Paleta, fontes, logo e gerador de carrosséis em [`identidade-colegio-capital/`]
 | 2026-W47 | [`01`](2026-W47/01), [`02`](2026-W47/02), [`03`](2026-W47/03), [`04` Token Anti-Golpe](2026-W47/04) |
 
 Materiais de apoio em [`materiais/`](materiais/).
+
+- Checklist antes de protocolar (citações geradas por IA), PDF: [`materiais/23-checklist-antes-de-protocolar.pdf`](materiais/23-checklist-antes-de-protocolar.pdf)
