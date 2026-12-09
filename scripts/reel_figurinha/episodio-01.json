@@ -1,0 +1,11 @@
+{
+  "etiqueta": "CURIOSIDADES NO DIREITO  #1",
+  "audio": "/home/claude/audio2/clean.wav",
+  "saida_sem_audio": "/tmp/ep01_video.mp4",
+  "cenas": [
+    {"inicio": 0, "fim": 4.55, "linhas": [{"texto": "O erro de IA que está"}, {"texto": "MULTANDO ADVOGADOS", "destaque": true}]},
+    {"inicio": 4.55, "fim": 12.2, "linhas": [{"texto": "Jurisprudência inventada é"}, {"texto": "LITIGÂNCIA DE MÁ-FÉ", "destaque": true}, {"texto": "multa e ofício à OAB"}]},
+    {"inicio": 12.2, "fim": 18.65, "linhas": [{"texto": "Confira cada citação"}, {"texto": "NA FONTE OFICIAL", "destaque": true}]},
+    {"inicio": 18.65, "fim": 23.9, "linhas": [{"texto": "Comenta aqui"}, {"texto": "CHECKLIST", "destaque": true}, {"texto": "e salva esse vídeo"}]}
+  ]
+}

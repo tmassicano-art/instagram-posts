@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## O erro de IA que está multando advogados
+Checklist com 10 conferências antes de protocolar: julgado na fonte oficial, trecho literal, tese vigente, lei atualizada e revisão humana, com o risco de litigância de má-fé (CPC, arts. 80 e 81).
+👉 [Abrir o checklist (PDF)](23-checklist-antes-de-protocolar.pdf)
+
 ## A IA escrevendo no seu estilo
 O método dos exemplos para a IA entregar um rascunho com a sua cara: 2 prompts prontos, checklist de anonimização e a tabela "se acontecer, faça" (LGPD, arts. 12 e 46; Estatuto da OAB, art. 32).
 👉 [Abrir o material](02-ensine-seu-estilo-a-ia.md)
