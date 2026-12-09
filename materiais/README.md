@@ -4,6 +4,11 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## A Justiça do Trabalho já fez 500 mil minutas com IA
+Checklist para conferir se a sentença enfrentou cada argumento antes de recorrer e o roteiro dos embargos por omissão (CPC, arts. 489, § 1º, IV, e 1.022; CLT, art. 897-A).
+👉 [Abrir o material](11-checklist-sentenca-e-embargos.md)
+
+
 ## O erro de IA que está multando advogados
 Checklist com 10 conferências antes de protocolar: julgado na fonte oficial, trecho literal, tese vigente, lei atualizada e revisão humana, com o risco de litigância de má-fé (CPC, arts. 80 e 81).
 👉 [Abrir o checklist (PDF)](23-checklist-antes-de-protocolar.pdf)
