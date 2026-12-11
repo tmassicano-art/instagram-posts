@@ -78,6 +78,25 @@ def bubble(lines):
     if im.width>1000:
         r=1000/im.width; im=im.resize((1000,int(im.height*r)),Image.LANCZOS)
     return im
+# legendas (texto falado), embaixo, acima da faixa coberta pela interface do Instagram
+def legenda_img(texto, maxw=860):
+    f = ImageFont.truetype(PB, 52); ws = texto.split(); linhas = ['']
+    for w in ws:
+        c = (linhas[-1] + ' ' + w).strip()
+        if linhas[-1] and f.getbbox(c)[2] > maxw: linhas.append(w)
+        else: linhas[-1] = c
+    if len(linhas) == 2 and len(linhas[1].split()) == 1 and len(linhas[0].split()) > 2:   # equilibra as linhas
+        p0 = linhas[0].split(); linhas = [' '.join(p0[:-1]), p0[-1] + ' ' + linhas[1]]
+    lh = 66; larg = max(f.getbbox(l)[2] - f.getbbox(l)[0] for l in linhas)
+    bw, bh = larg + 64, lh * len(linhas) + 30
+    im = Image.new('RGBA', (bw + 20, bh + 20), (0, 0, 0, 0)); dd = ImageDraw.Draw(im)
+    dd.rounded_rectangle((10, 10, 10 + bw, 10 + bh), radius=26, fill=(12, 12, 12), outline=(255, 255, 255), width=5)
+    for i, l in enumerate(linhas):
+        bb = f.getbbox(l); x = 10 + (bw - (bb[2] - bb[0])) / 2 - bb[0]
+        dd.text((x, 10 + 15 + i * lh + (lh - 52) / 2 - bb[1] + 4), l, font=f, fill=(255, 255, 255))
+    return im
+LEG = [(l['inicio'], l['fim'], legenda_img(l['texto'])) for l in CFG.get('legendas', [])]
+LEG_Y = CFG.get('legenda_y', 1530)
 BUB=[bubble(s[2]) for s in SCENES]
 ROT=[-2.5,2.5,-2,2]
 def bookmark(t):
@@ -113,6 +132,12 @@ def frame(t):
                 kb=ease_back((t-a-0.5)/0.35); bj=10*abs(math.sin((t-a)*5))
                 bm=BM.resize((max(1,int(BM.width*kb)),max(1,int(BM.height*kb)))).rotate(-12,expand=True,resample=Image.BICUBIC)
                 fr.alpha_composite(bm,(880,int(760-bj)))
+    for a, b, im in LEG:
+        if a <= t < b:
+            k = min(1, 0.85 + 0.15 * (t - a) / 0.12)
+            li = im if k >= 1 else im.resize((int(im.width * k), int(im.height * k)), Image.BILINEAR)
+            fr.alpha_composite(li, (int(W / 2 - li.width / 2), int(LEG_Y - li.height / 2)))
+            break
     fr.alpha_composite(handle,((W-handle.width)//2,1815))
     return fr.convert('RGB')
 if len(sys.argv)>2:

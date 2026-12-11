@@ -14,7 +14,8 @@
           "texto": "INICIAL EM SÉRIE",
           "destaque": true
         }
-      ]
+      ],
+      "fala": "Já existe uma IA no Judiciário que caça petição inicial copiada e colada."
     },
     {
       "inicio": 5.26,
@@ -30,7 +31,8 @@
         {
           "texto": "emenda e documentos"
         }
-      ]
+      ],
+      "fala": "Pela Recomendação 159 do CNJ, inicial genérica é indício de litigância abusiva, e o STJ, no Tema 1198, deixa o juiz exigir emenda e documentos."
     },
     {
       "inicio": 17.65,
@@ -43,7 +45,8 @@
           "texto": "PROCURAÇÃO ATUALIZADA",
           "destaque": true
         }
-      ]
+      ],
+      "fala": "Use a IA para rascunhar, mas escreva os fatos de cada cliente e junte procuração e documentos atualizados."
     },
     {
       "inicio": 25.91,
@@ -59,7 +62,100 @@
         {
           "texto": "e salva esse vídeo"
         }
-      ]
+      ],
+      "fala": "Comenta aqui INICIAL e salva esse vídeo que eu vou te mandar um guia oficial."
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 0.96,
+      "texto": "Já existe uma IA"
+    },
+    {
+      "inicio": 0.96,
+      "fim": 2.39,
+      "texto": "no Judiciário que caça"
+    },
+    {
+      "inicio": 2.39,
+      "fim": 5.42,
+      "texto": "petição inicial copiada e colada"
+    },
+    {
+      "inicio": 5.42,
+      "fim": 7.1,
+      "texto": "Pela Recomendação 159"
+    },
+    {
+      "inicio": 7.1,
+      "fim": 9.4,
+      "texto": "do CNJ, inicial genérica"
+    },
+    {
+      "inicio": 9.4,
+      "fim": 11.62,
+      "texto": "é indício de litigância"
+    },
+    {
+      "inicio": 11.62,
+      "fim": 13.03,
+      "texto": "abusiva, e o STJ"
+    },
+    {
+      "inicio": 13.03,
+      "fim": 14.05,
+      "texto": "no Tema 1198"
+    },
+    {
+      "inicio": 14.05,
+      "fim": 15.85,
+      "texto": "deixa o juiz exigir"
+    },
+    {
+      "inicio": 15.85,
+      "fim": 17.79,
+      "texto": "emenda e documentos"
+    },
+    {
+      "inicio": 17.79,
+      "fim": 19.49,
+      "texto": "Use a IA para rascunhar"
+    },
+    {
+      "inicio": 19.49,
+      "fim": 21.13,
+      "texto": "mas escreva os fatos"
+    },
+    {
+      "inicio": 21.13,
+      "fim": 22.99,
+      "texto": "de cada cliente e junte"
+    },
+    {
+      "inicio": 22.99,
+      "fim": 24.58,
+      "texto": "procuração e documentos"
+    },
+    {
+      "inicio": 24.58,
+      "fim": 26.07,
+      "texto": "atualizados"
+    },
+    {
+      "inicio": 26.07,
+      "fim": 27.66,
+      "texto": "Comenta aqui INICIAL"
+    },
+    {
+      "inicio": 27.66,
+      "fim": 28.99,
+      "texto": "e salva esse vídeo"
+    },
+    {
+      "inicio": 28.99,
+      "fim": 31.68,
+      "texto": "que eu vou te mandar um guia oficial"
     }
   ]
 }
