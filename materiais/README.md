@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## A IA que caça petição inicial em série
+Checklist para usar IA na inicial sem cara de litigância abusiva: os indícios do CNJ, 11 conferências antes de distribuir, prompt de revisão e o que fazer se o juiz mandar emendar (Recomendação CNJ 159/2024; STJ, Tema 1198; CPC, art. 321).
+👉 [Abrir o material](24-checklist-inicial-sem-cara-de-serie.md)
+
 ## A Justiça do Trabalho já fez 500 mil minutas com IA
 Checklist para conferir se a sentença enfrentou cada argumento antes de recorrer e o roteiro dos embargos por omissão (CPC, arts. 489, § 1º, IV, e 1.022; CLT, art. 897-A).
 👉 [Abrir o material](11-checklist-sentenca-e-embargos.md)

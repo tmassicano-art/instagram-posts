@@ -1,0 +1,122 @@
+<!doctype html><html lang="pt-br"><head><meta name="viewport" content="width=device-width,initial-scale=1"><meta charset="utf-8"><title>A IA que caça petição inicial em série</title><style>
+@page{size:A4;margin:16mm 15mm 20mm}
+@page:first{margin-top:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0;background:#fff}
+body{font-family:"Segoe UI",Arial,sans-serif;color:#1d2a3f;font-size:10.5pt;line-height:1.5}
+.capa{background:linear-gradient(135deg,#061226 0%,#0b2350 60%,#123a7a 100%);color:#fff;
+  margin:0 -15mm 18px;padding:15mm 15mm 12mm;display:flex;gap:22px;align-items:center;position:relative}
+.capa .txt{flex:1}
+.kick{font-size:8.5pt;letter-spacing:2.2px;text-transform:uppercase;color:#7fb6ff;font-weight:700}
+.capa h1{font-size:25pt;line-height:1.08;margin:8px 0 8px;font-weight:900;letter-spacing:-.3px}
+.capa .sub{font-size:11.5pt;color:#c9dcff;margin:0}
+.capa .foto{width:118px;height:148px;border-radius:12px;background-size:cover;background-position:center 20%;
+  border:3px solid #3d8bff;flex:none;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.capa .barra{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#3d8bff,#7fb6ff)}
+.meta{display:flex;gap:18px;margin:0 0 14px}
+.meta .bloco{flex:1;background:#f3f7fe;border:1px solid #dbe6fa;border-radius:10px;padding:10px 14px}
+.meta .rot{font-size:7.5pt;letter-spacing:1.6px;text-transform:uppercase;color:#2f6fe0;font-weight:800;margin-bottom:6px}
+.chip{display:inline-block;background:#fff;border:1px solid #b9cff5;color:#0b2350;border-radius:20px;
+  padding:2px 10px;margin:0 5px 5px 0;font-size:8.5pt;font-weight:600}
+.sum{margin:0;padding:0;list-style:none;counter-reset:s}
+.sum li{font-size:9pt;margin:0 0 3px;color:#24365a}
+.sum li b{color:#2f6fe0;margin-right:6px}
+h2{font-size:14pt;color:#0b2350;margin:20px 0 8px;padding-bottom:5px;border-bottom:2px solid #e2ebfb;
+  display:flex;align-items:center;gap:10px;break-after:avoid;page-break-after:avoid}
+h2 .n{background:#2f6fe0;color:#fff;border-radius:8px;min-width:28px;height:28px;display:inline-flex;
+  align-items:center;justify-content:center;font-size:11pt;font-weight:900}
+h3{font-size:11pt;color:#2f6fe0;margin:14px 0 4px;break-after:avoid}
+p{margin:6px 0}
+ul,ol{margin:6px 0 8px;padding-left:20px}
+li{margin:0 0 4px}
+strong{color:#0b2350}
+a{color:#2f6fe0;text-decoration:none;word-break:break-all}
+.call{border-radius:10px;padding:10px 14px 10px 50px;margin:10px 0;position:relative;break-inside:avoid}
+.call .ic{position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:12pt}
+.call .lb{font-size:7.5pt;letter-spacing:1.5px;text-transform:uppercase;font-weight:800;margin-bottom:2px}
+.fund{background:#eef4ff;border-left:4px solid #2f6fe0}.fund .ic{background:#2f6fe0}.fund .lb{color:#2f6fe0}
+.alerta{background:#fff4ec;border-left:4px solid #e2701d}.alerta .ic{background:#e2701d}.alerta .lb{color:#c25a10}
+.dica{background:#ecf9f1;border-left:4px solid #1f9d55}.dica .ic{background:#1f9d55}.dica .lb{color:#1a8048}
+.ex{background:#f4f1fd;border-left:4px solid #6d4fd6}.ex .ic{background:#6d4fd6}.ex .lb{color:#5a3ec0}
+.quote{border-left:4px solid #b9cff5;background:#f7f9fd;padding:8px 14px;margin:10px 0;font-style:italic;color:#33466b}
+.prompt{background:#0b1830;border-radius:10px;margin:10px 0 12px;break-inside:avoid;overflow:hidden}
+.prompt .lb{background:#16305e;color:#9cc4ff;font-size:7.5pt;letter-spacing:1.6px;font-weight:800;padding:6px 14px;
+  text-transform:uppercase}
+.prompt pre{margin:0;padding:10px 14px 12px;color:#e3ecff;font-family:Consolas,"Cascadia Mono",monospace;
+  font-size:8.8pt;line-height:1.45;white-space:pre-wrap}
+ul.check{list-style:none;padding-left:0}
+ul.check li{position:relative;padding:5px 8px 5px 30px;margin:0 0 4px;background:#f7f9fd;border-radius:6px;break-inside:avoid}
+ul.check li:before{content:"";position:absolute;left:9px;top:8px;width:12px;height:12px;border:2px solid #2f6fe0;border-radius:3px;background:#fff}
+ol.passos{list-style:none;padding-left:0;counter-reset:p}
+ol.passos li{counter-increment:p;position:relative;padding:6px 10px 6px 42px;margin:0 0 6px;background:#f7f9fd;
+  border-radius:8px;break-inside:avoid}
+ol.passos li:before{content:counter(p);position:absolute;left:10px;top:6px;width:22px;height:22px;border-radius:6px;
+  background:#0b2350;color:#fff;font-weight:900;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:9.3pt;break-inside:avoid}
+th{background:#0b2350;color:#fff;text-align:left;padding:6px 9px;font-weight:700}
+td{padding:6px 9px;border-bottom:1px solid #e2ebfb;vertical-align:top}
+tr:nth-child(even) td{background:#f7f9fd}
+.fontes{font-size:8.5pt;color:#4a5b7c}
+.fontes li{margin-bottom:3px}
+.rodape{position:fixed;bottom:-12mm;left:0;right:0;font-size:7.5pt;color:#7d8daa;display:flex;justify-content:space-between;
+  border-top:1px solid #e2ebfb;padding-top:4px}
+.fim{margin-top:16px;background:#0b2350;color:#fff;border-radius:10px;padding:12px 16px;display:flex;
+  justify-content:space-between;align-items:center;break-inside:avoid}
+.fim b{color:#7fb6ff}
+.fim .s{font-size:8.5pt;color:#c9dcff}
+.kitcapa{min-height:250mm;display:flex;flex-direction:column}
+.quebra{break-before:page;page-break-before:always}
+</style></head><body><div class="rodape"><span>Thiago Massicano · Advogado · @thiago.massicano</span><span>Material informativo, sem caráter de consultoria</span></div><style>@media screen{body{max-width:820px;margin:0 auto;padding:0 14px 30px}.capa{margin:0 -14px 18px;padding:24px 18px 18px;flex-wrap:wrap}.capa h1{font-size:22pt}.meta{flex-direction:column}.rodape{display:none}table{display:block;overflow-x:auto}}</style><p style="margin:10px 0"><a href="index.html">&larr; Todos os materiais</a></p><div class="capa"><div class="txt"><div class="kick">@thiago.massicano · IA na advocacia</div><h1>A IA que caça petição inicial em série</h1><p class="sub">Checklist para usar IA na inicial sem que ela pareça litigância abusiva</p></div><div class="barra"></div></div><div class="meta"><div class="bloco"><div class="rot">Fundamentado em</div><span class="chip">Recomendação CNJ 159/2024, arts. 2º e 3º e Anexos A e B</span><span class="chip">STJ, Tema 1198</span><span class="chip">CPC, arts. 80 e 321</span></div><div class="bloco"><div class="rot">Neste material</div><ol class="sum"><li><b>01</b>Por que importa</li><li><b>02</b>O que costuma acender o alerta</li><li><b>03</b>Antes de distribuir</li><li><b>04</b>Prompt para revisar a inicial antes de protocolar</li><li><b>05</b>Se o juiz mandar emendar</li></ol></div></div><h2><span class="n">1</span>Por que importa</h2>
+<table><tr><th>O fato</th><th>A fonte</th></tr><tr><td>O Bastião usa IA para identificar demandas repetitivas e litigância abusiva: analisa petições iniciais e documentos anexados, identifica padrões de repetição, emite alertas e etiquetas e classifica processos em lote</td><td>CNJ, Agência CNJ de Notícias, 09/12/2026</td></tr><tr><td>Criado no TJPE, o Bastião foi nacionalizado em abril de 2026 pelo Conecta, do Programa Justiça 4.0, para uso pelos demais tribunais</td><td>idem</td></tr><tr><td>O CNJ recomenda aos tribunais sistemas de inteligência de dados que identifiquem padrões de conduta abusiva e enviem alertas aos magistrados</td><td>Recomendação CNJ 159/2024, Anexo C, item 2</td></tr></table>
+<div class="call fund"><div class="ic">§</div><div class="lb">Fundamento</div>Entre as condutas potencialmente abusivas, o CNJ lista a "distribuição de ações judiciais semelhantes, com petições iniciais que apresentam informações genéricas e causas de pedir idênticas, frequentemente diferenciadas apenas pelos dados pessoais das partes envolvidas, sem a devida particularização dos fatos do caso concreto" (Recomendação CNJ 159/2024, Anexo A, item 7).</div>
+<div class="call fund"><div class="ic">§</div><div class="lb">Fundamento</div>O STJ fixou que, "constatados indícios de litigância abusiva, o juiz pode exigir, de modo fundamentado e com observância à razoabilidade do caso concreto, a emenda da petição inicial a fim de demonstrar o interesse de agir e a autenticidade da postulação, respeitadas as regras de distribuição do ônus da prova" (Tema 1198, REsp 2.021.665, Corte Especial, julgado por maioria).</div>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Atenção</div>Usar IA não é litigância abusiva. O que a Recomendação aponta são indícios, a serem vistos em conjunto (art. 2º). O risco é a IA produzir, em escala, exatamente o padrão que a lista descreve: o mesmo texto para clientes diferentes.</div>
+<h2><span class="n">2</span>O que costuma acender o alerta</h2>
+<table><tr><th>Indício (Anexo A)</th><th>Como a IA pode produzi-lo sem você perceber</th></tr><tr><td>Inicial genérica, com causa de pedir idêntica e só os dados pessoais trocados (item 7)</td><td>Mesmo prompt e mesmo modelo para todos os clientes da tese</td></tr><tr><td>Causas de pedir alternativas, ligadas por hipóteses (item 8)</td><td>Texto do tipo "caso o réu não tenha..., caso tenha..."</td></tr><tr><td>Pedidos vagos, hipotéticos ou sem relação com a causa de pedir (item 9)</td><td>Lista de pedidos copiada do modelo, sem conferir o caso</td></tr><tr><td>Procuração incompleta ou com assinatura eletrônica não qualificada (item 11)</td><td>Procuração antiga reaproveitada no lote</td></tr><tr><td>Sem documentos essenciais da relação jurídica (item 12)</td><td>A peça fica pronta antes da documentação</td></tr><tr><td>Valor da causa elevado e aleatório (item 16)</td><td>Valor sugerido pela IA, sem cálculo</td></tr><tr><td>Justiça gratuita sem comprovação mínima (item 1)</td><td>Pedido padrão de gratuidade em todas as iniciais</td></tr><tr><td>Pedido padronizado de dispensa da audiência de conciliação (item 2)</td><td>Parágrafo fixo do modelo</td></tr></table>
+<h2><span class="n">3</span>Antes de distribuir</h2>
+<ul class="check">
+<li>Os fatos foram escritos a partir da conversa com este cliente e dos documentos dele, com datas, valores e circunstâncias próprias.</li>
+<li>Li a peça inteira e retirei o que não se aplica a este caso (hipóteses, pedidos e parágrafos de modelo).</li>
+<li>Cada pedido tem ligação lógica com a causa de pedir.</li>
+<li>Procuração atualizada, completa, com a assinatura e a data conferidas.</li>
+<li>Documentos que comprovam minimamente a relação jurídica (contrato, extrato, fatura, protocolo) estão juntados e legíveis.</li>
+<li>Comprovante de residência atual, coerente com o endereço da qualificação.</li>
+<li>Gratuidade, se pedida, acompanhada de documentos da situação econômica atual.</li>
+<li>Valor da causa calculado, com a conta demonstrada.</li>
+<li>Tentativa de solução administrativa comprovada, quando houver (protocolo, reclamação, resposta).</li>
+<li>Se o mesmo pedido já foi extinto sem resolução de mérito, a ação anterior está mencionada, com pedido de distribuição por dependência (CPC, art. 286, II).</li>
+<li>Toda lei e todo julgado citados foram conferidos na fonte oficial.</li>
+</ul>
+<h2><span class="n">4</span>Prompt para revisar a inicial antes de protocolar</h2>
+<div class="prompt"><div class="lb">Prompt · Revisão de particularização da inicial</div><pre>Você vai revisar uma petição inicial que eu redigi com apoio de IA.
+O objetivo é verificar se ela trata do caso concreto deste cliente
+ou se parece um texto genérico de série.
+
+1. Liste cada frase dos fatos que serviria, sem mudança, para qualquer
+   outro cliente com a mesma tese.
+2. Aponte causas de pedir alternativas ou hipotéticas (&quot;caso...&quot;, &quot;se...&quot;).
+3. Verifique se cada pedido decorre logicamente da causa de pedir.
+4. Indique quais documentos a peça menciona e quais fatos estão sem
+   documento correspondente.
+5. Não invente fatos nem preencha lacunas: onde faltar informação,
+   escreva [PERGUNTAR AO CLIENTE].
+
+Antes de colar, troquei nomes, CPF, endereço e número do processo
+por &quot;Cliente A&quot;, &quot;Réu B&quot; e &quot;Processo X&quot;.
+
+[cole aqui a peça anonimizada]</pre></div>
+<div class="call dica"><div class="ic">✓</div><div class="lb">Na prática</div>Use a IA para a estrutura, o direito e a revisão. Os fatos, os documentos e a conferência final são do advogado que assina, e é isso que diferencia uma ação legítima de uma ação de série.</div>
+<h2><span class="n">5</span>Se o juiz mandar emendar</h2>
+<table><tr><th>Situação</th><th>O que fazer</th></tr><tr><td>Despacho exige procuração atualizada, declarações ou documentos</td><td>Cumpra no prazo de 15 dias (CPC, art. 321) e junte tudo de uma vez</td></tr><tr><td>Despacho genérico, sem indicar o que falta</td><td>Peça que o juízo indique com precisão o que deve ser corrigido (art. 321, parte final)</td></tr><tr><td>Exigência que inverte indevidamente o ônus da prova</td><td>Cumpra o que for razoável e demonstre o limite: o Tema 1198 manda respeitar as regras de distribuição do ônus da prova</td></tr><tr><td>Designação de audiência para ouvir o cliente (Anexo B, item 2)</td><td>Prepare o cliente: ele deve conhecer a ação e o pedido</td></tr></table>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Erro comum</div>Desistir da ação logo depois do despacho que pede documentos. A própria Recomendação lista essa desistência como conduta potencialmente abusiva (Anexo A, item 3).</div>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Atenção</div>A litigância de má-fé tem hipóteses próprias, como alterar a verdade dos fatos e proceder de modo temerário (CPC, art. 80, II e V). Fatos inventados pela IA e não conferidos colocam a peça nessa zona de risco.</div>
+<h2>Fontes</h2><div class="fontes">
+<!--fontes-->
+<ul>
+<li>CNJ, "Webinário apresenta ferramenta de IA que identifica litigância abusiva", 09/12/2026: <a href="https://www.cnj.jus.br/webinario-apresenta-ferramenta-de-ia-que-identifica-litigancia-abusiva/">https://www.cnj.jus.br/webinario-apresenta-ferramenta-de-ia-que-identifica-litigancia-abusiva/</a></li>
+<li>Recomendação CNJ 159/2024 (vigente): <a href="https://atos.cnj.jus.br/atos/detalhar/5822">https://atos.cnj.jus.br/atos/detalhar/5822</a></li>
+<li>STJ, Tema 1198 (REsp 2.021.665, Corte Especial): <a href="https://processo.stj.jus.br/processo/revista/inteiroteor/?num_registro=202202627536&amp;dt_publicacao=11%2F06%2F2026">https://processo.stj.jus.br/processo/revista/inteiroteor/?num_registro=202202627536&amp;dt_publicacao=11%2F06%2F2026</a></li>
+<li>Código de Processo Civil (Lei 13.105/2015), arts. 80, 286 e 321: <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm">https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm</a></li>
+</ul>
+<p>Material informativo, sem caráter de consultoria.</p></div><div class="fim"><div><b>Gostou?</b> Salve este PDF e compartilhe com um colega.<div class="s">Mais conteúdo prático de IA na advocacia em @thiago.massicano</div></div><div class="s">Material informativo,<br>sem caráter de consultoria.</div></div></body></html>

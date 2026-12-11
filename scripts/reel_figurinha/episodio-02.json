@@ -1,0 +1,11 @@
+{
+  "etiqueta": "CURIOSIDADES NO DIREITO  #02",
+  "audio": "/tmp/claude-0/-home-claude-instagram-posts/46e0ade1-d264-5533-ba99-2986d9147ce7/scratchpad/ep02/clean.wav",
+  "saida_sem_audio": "/tmp/claude-0/-home-claude-instagram-posts/46e0ade1-d264-5533-ba99-2986d9147ce7/scratchpad/ep02/ep02_video.mp4",
+  "cenas": [
+    {"inicio": 0, "fim": 6.95, "linhas": [{"texto": "Já existe uma IA que caça"}, {"texto": "INICIAL EM SÉRIE", "destaque": true}]},
+    {"inicio": 6.95, "fim": 21.95, "linhas": [{"texto": "Recomendação CNJ 159 e Tema 1198"}, {"texto": "LITIGÂNCIA ABUSIVA", "destaque": true}, {"texto": "emenda e documentos"}]},
+    {"inicio": 21.95, "fim": 31.5, "linhas": [{"texto": "Fatos de cada cliente e"}, {"texto": "PROCURAÇÃO ATUALIZADA", "destaque": true}]},
+    {"inicio": 31.5, "fim": 38.0, "linhas": [{"texto": "Comenta aqui"}, {"texto": "INICIAL", "destaque": true}, {"texto": "e salva esse vídeo"}]}
+  ]
+}
