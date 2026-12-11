@@ -1,0 +1,119 @@
+<!doctype html><html lang="pt-br"><head><meta charset="utf-8"><title>Checklist anti-ialês</title><style>
+@page{size:A4;margin:16mm 15mm 20mm}
+@page:first{margin-top:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0;background:#fff}
+body{font-family:"Segoe UI",Arial,sans-serif;color:#1d2a3f;font-size:10.5pt;line-height:1.5}
+.capa{background:linear-gradient(135deg,#061226 0%,#0b2350 60%,#123a7a 100%);color:#fff;
+  margin:0 -15mm 18px;padding:15mm 15mm 12mm;display:flex;gap:22px;align-items:center;position:relative}
+.capa .txt{flex:1}
+.kick{font-size:8.5pt;letter-spacing:2.2px;text-transform:uppercase;color:#7fb6ff;font-weight:700}
+.capa h1{font-size:25pt;line-height:1.08;margin:8px 0 8px;font-weight:900;letter-spacing:-.3px}
+.capa .sub{font-size:11.5pt;color:#c9dcff;margin:0}
+.capa .foto{width:118px;height:148px;border-radius:12px;background-size:cover;background-position:center 20%;
+  border:3px solid #3d8bff;flex:none;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.capa .barra{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#3d8bff,#7fb6ff)}
+.meta{display:flex;gap:18px;margin:0 0 14px}
+.meta .bloco{flex:1;background:#f3f7fe;border:1px solid #dbe6fa;border-radius:10px;padding:10px 14px}
+.meta .rot{font-size:7.5pt;letter-spacing:1.6px;text-transform:uppercase;color:#2f6fe0;font-weight:800;margin-bottom:6px}
+.chip{display:inline-block;background:#fff;border:1px solid #b9cff5;color:#0b2350;border-radius:20px;
+  padding:2px 10px;margin:0 5px 5px 0;font-size:8.5pt;font-weight:600}
+.sum{margin:0;padding:0;list-style:none;counter-reset:s}
+.sum li{font-size:9pt;margin:0 0 3px;color:#24365a}
+.sum li b{color:#2f6fe0;margin-right:6px}
+h2{font-size:14pt;color:#0b2350;margin:20px 0 8px;padding-bottom:5px;border-bottom:2px solid #e2ebfb;
+  display:flex;align-items:center;gap:10px;break-after:avoid;page-break-after:avoid}
+h2 .n{background:#2f6fe0;color:#fff;border-radius:8px;min-width:28px;height:28px;display:inline-flex;
+  align-items:center;justify-content:center;font-size:11pt;font-weight:900}
+h3{font-size:11pt;color:#2f6fe0;margin:14px 0 4px;break-after:avoid}
+p{margin:6px 0}
+ul,ol{margin:6px 0 8px;padding-left:20px}
+li{margin:0 0 4px}
+strong{color:#0b2350}
+a{color:#2f6fe0;text-decoration:none;word-break:break-all}
+.call{border-radius:10px;padding:10px 14px 10px 50px;margin:10px 0;position:relative;break-inside:avoid}
+.call .ic{position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:12pt}
+.call .lb{font-size:7.5pt;letter-spacing:1.5px;text-transform:uppercase;font-weight:800;margin-bottom:2px}
+.fund{background:#eef4ff;border-left:4px solid #2f6fe0}.fund .ic{background:#2f6fe0}.fund .lb{color:#2f6fe0}
+.alerta{background:#fff4ec;border-left:4px solid #e2701d}.alerta .ic{background:#e2701d}.alerta .lb{color:#c25a10}
+.dica{background:#ecf9f1;border-left:4px solid #1f9d55}.dica .ic{background:#1f9d55}.dica .lb{color:#1a8048}
+.ex{background:#f4f1fd;border-left:4px solid #6d4fd6}.ex .ic{background:#6d4fd6}.ex .lb{color:#5a3ec0}
+.quote{border-left:4px solid #b9cff5;background:#f7f9fd;padding:8px 14px;margin:10px 0;font-style:italic;color:#33466b}
+.prompt{background:#0b1830;border-radius:10px;margin:10px 0 12px;break-inside:avoid;overflow:hidden}
+.prompt .lb{background:#16305e;color:#9cc4ff;font-size:7.5pt;letter-spacing:1.6px;font-weight:800;padding:6px 14px;
+  text-transform:uppercase}
+.prompt pre{margin:0;padding:10px 14px 12px;color:#e3ecff;font-family:Consolas,"Cascadia Mono",monospace;
+  font-size:8.8pt;line-height:1.45;white-space:pre-wrap}
+ul.check{list-style:none;padding-left:0}
+ul.check li{position:relative;padding:5px 8px 5px 30px;margin:0 0 4px;background:#f7f9fd;border-radius:6px;break-inside:avoid}
+ul.check li:before{content:"";position:absolute;left:9px;top:8px;width:12px;height:12px;border:2px solid #2f6fe0;border-radius:3px;background:#fff}
+ol.passos{list-style:none;padding-left:0;counter-reset:p}
+ol.passos li{counter-increment:p;position:relative;padding:6px 10px 6px 42px;margin:0 0 6px;background:#f7f9fd;
+  border-radius:8px;break-inside:avoid}
+ol.passos li:before{content:counter(p);position:absolute;left:10px;top:6px;width:22px;height:22px;border-radius:6px;
+  background:#0b2350;color:#fff;font-weight:900;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:9.3pt;break-inside:avoid}
+th{background:#0b2350;color:#fff;text-align:left;padding:6px 9px;font-weight:700}
+td{padding:6px 9px;border-bottom:1px solid #e2ebfb;vertical-align:top}
+tr:nth-child(even) td{background:#f7f9fd}
+.fontes{font-size:8.5pt;color:#4a5b7c}
+.fontes li{margin-bottom:3px}
+.rodape{position:fixed;bottom:-12mm;left:0;right:0;font-size:7.5pt;color:#7d8daa;display:flex;justify-content:space-between;
+  border-top:1px solid #e2ebfb;padding-top:4px}
+.fim{margin-top:16px;background:#0b2350;color:#fff;border-radius:10px;padding:12px 16px;display:flex;
+  justify-content:space-between;align-items:center;break-inside:avoid}
+.fim b{color:#7fb6ff}
+.fim .s{font-size:8.5pt;color:#c9dcff}
+.kitcapa{min-height:250mm;display:flex;flex-direction:column}
+.quebra{break-before:page;page-break-before:always}
+</style></head><body><div class="rodape"><span>Thiago Massicano · Advogado · @thiago.massicano</span><span>Material informativo, sem caráter de consultoria</span></div><div class="capa"><div class="txt"><div class="kick">@thiago.massicano · IA na advocacia</div><h1>Checklist anti-ialês</h1><p class="sub">Como revisar a minuta feita com IA para que ela pareça (e seja) escrita por um advogado que pensou o caso</p></div><div class="foto" style="background-image:url('file:///C:/Users/Dr.Thiago/OneDrive/Instagram%20-%20IA%20na%20Advocacia/Fotos/03-retrato-mao-no-queixo.jpg')"></div><div class="barra"></div></div><div class="meta"><div class="bloco"><div class="rot">Fundamentado em</div><span class="chip">Lei 15.263/2025 (Política Nacional de Linguagem Simples), art. 5º</span><span class="chip">Lei 8.906/1994 (Estatuto da Advocacia), art. 32</span></div><div class="bloco"><div class="rot">Neste material</div><ol class="sum"><li><b>01</b>Por que importa</li><li><b>02</b>1. As marcas do ialês (procure na sua minuta)</li><li><b>03</b>2. O teste das 3 perguntas</li><li><b>04</b>3. Pedido de revisão pronto para copiar</li><li><b>05</b>4. Checklist final antes de protocolar</li></ol></div></div><h2><span class="n">1</span>Por que importa</h2>
+<div class="call fund"><div class="ic">§</div><div class="lb">Fundamento</div>"O advogado é responsável pelos atos que, no exercício profissional, praticar com dolo ou culpa" (Lei 8.906/1994, art. 32). A minuta pode nascer na IA; a peça protocolada é sua.</div>
+<p>Em artigo no ConJur de 03/12/2026, o advogado e professor Thiago Lima Breus deu nome ao problema: o "ialês", a linguagem que reproduz a aparência de um raciocínio elaborado sem que o autor tenha feito o trabalho intelectual. O texto sai limpo, em frases curtas e tópicos. O defeito é de substância: a peça não diz o que o caso exige. E o leitor que reconhece o padrão passa a desconfiar do resto.</p>
+<table><tr><th>O fato</th><th>A fonte</th></tr><tr><td>"Ialês": aparência de raciocínio sem o trabalho intelectual</td><td>ConJur, 03/12/2026</td></tr><tr><td>Nenhum sinal de estilo prova, sozinho, que o texto é de IA</td><td>ConJur, 03/12/2026 (citando o guia de sinais da Wikipédia)</td></tr><tr><td>Linguagem simples (ordem direta, frases curtas, uma ideia por parágrafo) é política nacional para a comunicação do poder público</td><td>Lei 15.263/2025, arts. 1º e 5º</td></tr></table>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Atenção</div>A Lei 15.263/2025 se dirige à administração pública, não à petição do advogado. Ela serve aqui como referência de clareza, não como obrigação.</div>
+<h2><span class="n">2</span>1. As marcas do ialês (procure na sua minuta)</h2>
+<ul class="check">
+<li><strong>Abertura que serve a qualquer processo:</strong> "No cenário atual, cada vez mais dinâmico e desafiador..."</li>
+<li><strong>Contraste de fachada:</strong> "não se trata de X, mas de Y", negando o que ninguém afirmou</li>
+<li><strong>Autoridade sem dono:</strong> "a doutrina entende", "a jurisprudência é pacífica", sem dizer qual</li>
+<li><strong>Importância anunciada, não demonstrada:</strong> "é importante destacar", "é crucial", "pilar fundamental"</li>
+<li><strong>Adjetivos em fila:</strong> "de forma séria, diligente e comprometida"</li>
+<li><strong>Fórmulas prontas:</strong> "divisor de águas", "regra de ouro", "verdadeira jornada"</li>
+<li><strong>Negrito decorativo e travessão em excesso</strong></li>
+<li><strong>Dezenas de pedidos sucessivos</strong>, sem argumento correspondente</li>
+</ul>
+<div class="call dica"><div class="ic">✓</div><div class="lb">Na prática</div>Uma ou duas marcas isoladas não são problema. O alerta é a soma delas num texto que não cita fato, prova ou folha dos autos.</div>
+<h2><span class="n">3</span>2. O teste das 3 perguntas</h2>
+<ol class="passos" style="counter-reset:p 0">
+<li><strong>Autoria:</strong> você defende cada frase da peça sem consultar a minuta? Se não sabe de onde veio uma afirmação ou por que o precedente se aplica, a revisão não terminou.</li>
+<li><strong>Caso:</strong> a abertura serve só a este processo? Troque a introdução genérica pelo fato decisivo, com a prova e a folha.</li>
+<li><strong>Corte:</strong> cada tese decide alguma coisa? Fique com as que podem determinar o julgamento e corte as que só ocupam espaço.</li>
+</ol>
+<div class="call ex"><div class="ic">→</div><div class="lb">Exemplo</div>(o do próprio artigo) Em vez de três parágrafos sobre "o pilar fundamental da fundamentação", uma linha: "A sentença afirma que não há prova do pagamento, mas o recibo está na fl. 47 e ela não o menciona."</div>
+<h2><span class="n">4</span>3. Pedido de revisão pronto para copiar</h2>
+<p>Use com a minuta anonimizada (sem nomes, CPF, endereços ou número do processo):</p>
+<div class="prompt"><div class="lb">Prompt · revisão anti-ialês</div><pre>Revise o texto abaixo como um juiz experiente e impaciente.
+1. Marque cada frase que serviria a qualquer processo (genérica) e explique por quê.
+2. Marque contrastes do tipo &quot;não se trata de X, mas de Y&quot;, autoridades sem fonte (&quot;a doutrina entende&quot;) e adjetivos em fila.
+3. Para cada trecho marcado, diga qual FATO, PROVA ou FOLHA deveria estar no lugar. Se o texto não tiver essa informação, escreva &quot;falta o fato&quot; e NÃO invente.
+4. Liste as teses que não mudam o resultado e poderiam ser cortadas.
+Não reescreva a peça inteira. Devolva só a tabela: trecho | problema | o que colocar no lugar.</pre></div>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Erro comum</div>Pedir para a IA "deixar mais humano" ou "tirar a cara de IA". Ela troca as fórmulas por outras fórmulas. O que resolve é o advogado pôr o fato do caso no lugar.</div>
+<h2><span class="n">5</span>4. Checklist final antes de protocolar</h2>
+<ul class="check">
+<li>A primeira página diz o que aconteceu e o que se pede, com o fato decisivo</li>
+<li>Toda citação de lei, súmula ou julgado foi conferida na fonte oficial</li>
+<li>Toda referência a prova tem ID ou folha</li>
+<li>Nenhuma autoridade "sem dono"</li>
+<li>Os pedidos correspondem, um a um, a argumentos da peça</li>
+<li>Você leu a peça inteira em voz alta (ou pelo menos a abertura e os pedidos)</li>
+</ul>
+<h2>Fontes</h2><div class="fontes">
+<!--fontes-->
+<ul>
+<li>ConJur, "IAgora? Nem saímos do 'juridiquês' e já caímos no 'ialês'", Thiago Lima Breus, 03/12/2026: <a href="https://conjur.com.br/2026-dez-03/iagora-nem-saimos-do-juridiques-e-ja-caimos-no-iales/">https://conjur.com.br/2026-dez-03/iagora-nem-saimos-do-juridiques-e-ja-caimos-no-iales/</a></li>
+<li>Lei 15.263/2025 (Política Nacional de Linguagem Simples): <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm">https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm</a></li>
+<li>Lei 8.906/1994 (Estatuto da Advocacia), art. 32: <a href="https://www.planalto.gov.br/ccivil_03/leis/l8906.htm">https://www.planalto.gov.br/ccivil_03/leis/l8906.htm</a></li>
+</ul>
+<p>Material informativo, sem caráter de consultoria.</p></div><div class="fim"><div><b>Gostou?</b> Salve este PDF e compartilhe com um colega.<div class="s">Mais conteúdo prático de IA na advocacia em @thiago.massicano</div></div><div class="s">Material informativo,<br>sem caráter de consultoria.</div></div></body></html>

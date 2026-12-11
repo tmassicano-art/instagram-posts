@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## Depois do juridiquês, o ialês: o texto de IA que o juiz pula
+Checklist anti-ialês para revisar a minuta feita com IA antes de protocolar: o teste das 3 perguntas e um pedido de revisão pronto para copiar (Lei 15.263/2025, art. 5º; Estatuto da OAB, art. 32).
+👉 [Abrir o material](13-checklist-anti-iales.md)
+
 ## A IA que caça petição inicial em série
 Checklist para usar IA na inicial sem cara de litigância abusiva: os indícios do CNJ, 11 conferências antes de distribuir, prompt de revisão e o que fazer se o juiz mandar emendar (Recomendação CNJ 159/2024; STJ, Tema 1198; CPC, art. 321).
 👉 [Abrir o material](24-checklist-inicial-sem-cara-de-serie.md)
