@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## Pedido de exclusão de dados chega à sua IA
+Roteiro para responder ao titular que pede a eliminação dos dados, incluindo o que já foi parar nas ferramentas de IA, com modelo de pedido ao fornecedor (LGPD, arts. 16, 18, 37 e 39).
+👉 [Abrir o material](19-roteiro-pedido-de-exclusao-e-ia.md)
+
 ## Honorários na peça feita por IA: 4 conferências antes de protocolar
 Checklist do art. 85 do CPC para conferir o capítulo de honorários da minuta feita com IA, parágrafo por parágrafo, com um pedido de conferência pronto para copiar (CPC, art. 85, §§ 2º, 6º-A, 8º, 11 e 14).
 👉 [Abrir o material](17-checklist-honorarios-art-85.md)
