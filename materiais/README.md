@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## Honorários na peça feita por IA: 4 conferências antes de protocolar
+Checklist do art. 85 do CPC para conferir o capítulo de honorários da minuta feita com IA, parágrafo por parágrafo, com um pedido de conferência pronto para copiar (CPC, art. 85, §§ 2º, 6º-A, 8º, 11 e 14).
+👉 [Abrir o material](17-checklist-honorarios-art-85.md)
+
 ## Depois do juridiquês, o ialês: o texto de IA que o juiz pula
 Checklist anti-ialês para revisar a minuta feita com IA antes de protocolar: o teste das 3 perguntas e um pedido de revisão pronto para copiar (Lei 15.263/2025, art. 5º; Estatuto da OAB, art. 32).
 👉 [Abrir o material](13-checklist-anti-iales.md)
