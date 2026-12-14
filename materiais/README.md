@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## Antes de ligar o agente de IA no seu e-mail
+Checklist para conectar um agente de IA ao e-mail e à agenda do escritório: as cláusulas que você precisa ler, o que configurar e o registro de permissões (LGPD, art. 46).
+👉 [Abrir o material](01-checklist-agente-de-ia-no-email.md)
+
 ## Pedido de exclusão de dados chega à sua IA
 Roteiro para responder ao titular que pede a eliminação dos dados, incluindo o que já foi parar nas ferramentas de IA, com modelo de pedido ao fornecedor (LGPD, arts. 16, 18, 37 e 39).
 👉 [Abrir o material](19-roteiro-pedido-de-exclusao-e-ia.md)
