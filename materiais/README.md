@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## 4 cláusulas de IA que faltam no contrato com o seu fornecedor
+Modelo comentado das 4 cláusulas para o fornecedor que usa IA (dados fora do treino, titularidade da entrega, revisão humana e aviso de incidente), com checklist antes de assinar o aditivo e exemplo fictício.
+👉 [Abrir o material](02-clausulas-de-ia-contrato-com-fornecedor.md)
+
 ## Antes de ligar o agente de IA no seu e-mail
 Checklist para conectar um agente de IA ao e-mail e à agenda do escritório: as cláusulas que você precisa ler, o que configurar e o registro de permissões (LGPD, art. 46).
 👉 [Abrir o material](01-checklist-agente-de-ia-no-email.md)
