@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## Sessão virtual: 4 pedidos à IA e o calendário do advogado
+Os prazos da Resolução CNJ 591/2024 (pauta, sustentação gravada, destaque e esclarecimento de fato) em calendário, com 4 pedidos à IA prontos para copiar.
+👉 [Abrir o material](07-sessao-virtual-4-pedidos-a-ia.md)
+
 ## 4 cláusulas de IA que faltam no contrato com o seu fornecedor
 Modelo comentado das 4 cláusulas para o fornecedor que usa IA (dados fora do treino, titularidade da entrega, revisão humana e aviso de incidente), com checklist antes de assinar o aditivo e exemplo fictício.
 👉 [Abrir o material](02-clausulas-de-ia-contrato-com-fornecedor.md)
