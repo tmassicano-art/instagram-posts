@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## O juiz quer saber se você usou IA
+Guia da declaração de uso de IA na Justiça Federal da 3ª Região: as 3 diretrizes, checklist antes de declarar e dois modelos prontos para copiar, com e sem IA (TRF3, Resolução PRES 839/2026; Recomendação CFOAB 001/2024; CPC, art. 77, I).
+👉 [Abrir o material](25-declaracao-de-uso-de-ia-trf3.md)
+
 ## Sessão virtual: 4 pedidos à IA e o calendário do advogado
 Os prazos da Resolução CNJ 591/2024 (pauta, sustentação gravada, destaque e esclarecimento de fato) em calendário, com 4 pedidos à IA prontos para copiar.
 👉 [Abrir o material](07-sessao-virtual-4-pedidos-a-ia.md)

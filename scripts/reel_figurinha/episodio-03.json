@@ -1,0 +1,156 @@
+{
+  "etiqueta": "CURIOSIDADES NO DIREITO  #03",
+  "audio": "/tmp/claude-0/-home-claude-instagram-posts/cf12da4f-d4f4-57f2-baf8-bf51d55d4140/scratchpad/ep03/fast.wav",
+  "saida_sem_audio": "/tmp/claude-0/-home-claude-instagram-posts/cf12da4f-d4f4-57f2-baf8-bf51d55d4140/scratchpad/ep03/ep03_video.mp4",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 6.19,
+      "linhas": [
+        {
+          "texto": "O juiz pode perguntar se você usou"
+        },
+        {
+          "texto": "IA NA PETIÇÃO",
+          "destaque": true
+        }
+      ],
+      "fala": "Na Justiça Federal de São Paulo, o juiz pode te perguntar se a sua petição foi feita com IA."
+    },
+    {
+      "inicio": 6.19,
+      "fim": 15.82,
+      "linhas": [
+        {
+          "texto": "TRF3, Resolução PRES 839/2026"
+        },
+        {
+          "texto": "DECLARAÇÃO VOLUNTÁRIA",
+          "destaque": true
+        },
+        {
+          "texto": "sem sanção para quem não declara"
+        }
+      ],
+      "fala": "A Resolução 839 do TRF3 recomenda declarar a ferramenta e os trechos, mas quem não declara não sofre sanção."
+    },
+    {
+      "inicio": 15.82,
+      "fim": 25.29,
+      "linhas": [
+        {
+          "texto": "Declare, confira e"
+        },
+        {
+          "texto": "REVISE ANTES DE ASSINAR",
+          "destaque": true
+        }
+      ],
+      "fala": "Se usar, declare em uma linha, confira cada citação na fonte oficial e revise tudo, porque a assinatura é sua."
+    },
+    {
+      "inicio": 25.29,
+      "fim": 31.52,
+      "linhas": [
+        {
+          "texto": "Comenta aqui"
+        },
+        {
+          "texto": "MODELO",
+          "destaque": true
+        },
+        {
+          "texto": "e salva esse vídeo"
+        }
+      ],
+      "fala": "Comenta aqui MODELO e salva esse vídeo que eu vou te mandar um guia oficial."
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": -0.03,
+      "fim": 1.29,
+      "texto": "Na Justiça Federal"
+    },
+    {
+      "inicio": 1.29,
+      "fim": 2.86,
+      "texto": "de São Paulo, o juiz pode"
+    },
+    {
+      "inicio": 2.86,
+      "fim": 4.27,
+      "texto": "te perguntar se a sua"
+    },
+    {
+      "inicio": 4.27,
+      "fim": 6.29,
+      "texto": "petição foi feita com IA"
+    },
+    {
+      "inicio": 6.29,
+      "fim": 8.29,
+      "texto": "A Resolução 839 do TRF3"
+    },
+    {
+      "inicio": 8.29,
+      "fim": 10.08,
+      "texto": "recomenda declarar"
+    },
+    {
+      "inicio": 10.08,
+      "fim": 12.31,
+      "texto": "a ferramenta e os trechos"
+    },
+    {
+      "inicio": 12.31,
+      "fim": 14.42,
+      "texto": "mas quem não declara não"
+    },
+    {
+      "inicio": 14.42,
+      "fim": 15.92,
+      "texto": "sofre sanção"
+    },
+    {
+      "inicio": 15.92,
+      "fim": 17.28,
+      "texto": "Se usar, declare"
+    },
+    {
+      "inicio": 17.28,
+      "fim": 19.48,
+      "texto": "em uma linha, confira cada"
+    },
+    {
+      "inicio": 19.48,
+      "fim": 21.68,
+      "texto": "citação na fonte oficial"
+    },
+    {
+      "inicio": 21.68,
+      "fim": 22.83,
+      "texto": "e revise tudo"
+    },
+    {
+      "inicio": 22.83,
+      "fim": 25.39,
+      "texto": "porque a assinatura é sua"
+    },
+    {
+      "inicio": 25.39,
+      "fim": 27.08,
+      "texto": "Comenta aqui MODELO"
+    },
+    {
+      "inicio": 27.08,
+      "fim": 28.57,
+      "texto": "e salva esse vídeo"
+    },
+    {
+      "inicio": 28.57,
+      "fim": 31.62,
+      "texto": "que eu vou te mandar um guia oficial"
+    }
+  ]
+}
