@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## Citação falsa da IA vira multa na causa
+10 conferências antes de protocolar uma peça feita com IA: julgados, lei e doutrina, fatos e documentos (CPC, arts. 77, 80 e 81; Lei 8.906/1994, art. 32).
+👉 [Abrir o material](18-10-conferencias-antes-de-protocolar.md)
+
 ## O juiz quer saber se você usou IA
 Guia da declaração de uso de IA na Justiça Federal da 3ª Região: as 3 diretrizes, checklist antes de declarar e dois modelos prontos para copiar, com e sem IA (TRF3, Resolução PRES 839/2026; Recomendação CFOAB 001/2024; CPC, art. 77, I).
 👉 [Abrir o material](25-declaracao-de-uso-de-ia-trf3.md)

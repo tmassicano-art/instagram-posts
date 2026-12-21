@@ -1,0 +1,117 @@
+<!doctype html><html lang="pt-br"><head><meta charset="utf-8"><title>O juiz quer saber se você usou IA</title><style>
+@page{size:A4;margin:16mm 15mm 20mm}
+@page:first{margin-top:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0;background:#fff}
+body{font-family:"Segoe UI",Arial,sans-serif;color:#1d2a3f;font-size:10.5pt;line-height:1.5}
+.capa{background:linear-gradient(135deg,#061226 0%,#0b2350 60%,#123a7a 100%);color:#fff;
+  margin:0 -15mm 18px;padding:15mm 15mm 12mm;display:flex;gap:22px;align-items:center;position:relative}
+.capa .txt{flex:1}
+.kick{font-size:8.5pt;letter-spacing:2.2px;text-transform:uppercase;color:#7fb6ff;font-weight:700}
+.capa h1{font-size:25pt;line-height:1.08;margin:8px 0 8px;font-weight:900;letter-spacing:-.3px}
+.capa .sub{font-size:11.5pt;color:#c9dcff;margin:0}
+.capa .foto{width:118px;height:148px;border-radius:12px;background-size:cover;background-position:center 20%;
+  border:3px solid #3d8bff;flex:none;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.capa .barra{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#3d8bff,#7fb6ff)}
+.meta{display:flex;gap:18px;margin:0 0 14px}
+.meta .bloco{flex:1;background:#f3f7fe;border:1px solid #dbe6fa;border-radius:10px;padding:10px 14px}
+.meta .rot{font-size:7.5pt;letter-spacing:1.6px;text-transform:uppercase;color:#2f6fe0;font-weight:800;margin-bottom:6px}
+.chip{display:inline-block;background:#fff;border:1px solid #b9cff5;color:#0b2350;border-radius:20px;
+  padding:2px 10px;margin:0 5px 5px 0;font-size:8.5pt;font-weight:600}
+.sum{margin:0;padding:0;list-style:none;counter-reset:s}
+.sum li{font-size:9pt;margin:0 0 3px;color:#24365a}
+.sum li b{color:#2f6fe0;margin-right:6px}
+h2{font-size:14pt;color:#0b2350;margin:20px 0 8px;padding-bottom:5px;border-bottom:2px solid #e2ebfb;
+  display:flex;align-items:center;gap:10px;break-after:avoid;page-break-after:avoid}
+h2 .n{background:#2f6fe0;color:#fff;border-radius:8px;min-width:28px;height:28px;display:inline-flex;
+  align-items:center;justify-content:center;font-size:11pt;font-weight:900}
+h3{font-size:11pt;color:#2f6fe0;margin:14px 0 4px;break-after:avoid}
+p{margin:6px 0}
+ul,ol{margin:6px 0 8px;padding-left:20px}
+li{margin:0 0 4px}
+strong{color:#0b2350}
+a{color:#2f6fe0;text-decoration:none;word-break:break-all}
+.call{border-radius:10px;padding:10px 14px 10px 50px;margin:10px 0;position:relative;break-inside:avoid}
+.call .ic{position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:12pt}
+.call .lb{font-size:7.5pt;letter-spacing:1.5px;text-transform:uppercase;font-weight:800;margin-bottom:2px}
+.fund{background:#eef4ff;border-left:4px solid #2f6fe0}.fund .ic{background:#2f6fe0}.fund .lb{color:#2f6fe0}
+.alerta{background:#fff4ec;border-left:4px solid #e2701d}.alerta .ic{background:#e2701d}.alerta .lb{color:#c25a10}
+.dica{background:#ecf9f1;border-left:4px solid #1f9d55}.dica .ic{background:#1f9d55}.dica .lb{color:#1a8048}
+.ex{background:#f4f1fd;border-left:4px solid #6d4fd6}.ex .ic{background:#6d4fd6}.ex .lb{color:#5a3ec0}
+.quote{border-left:4px solid #b9cff5;background:#f7f9fd;padding:8px 14px;margin:10px 0;font-style:italic;color:#33466b}
+.prompt{background:#0b1830;border-radius:10px;margin:10px 0 12px;break-inside:avoid;overflow:hidden}
+.prompt .lb{background:#16305e;color:#9cc4ff;font-size:7.5pt;letter-spacing:1.6px;font-weight:800;padding:6px 14px;
+  text-transform:uppercase}
+.prompt pre{margin:0;padding:10px 14px 12px;color:#e3ecff;font-family:Consolas,"Cascadia Mono",monospace;
+  font-size:8.8pt;line-height:1.45;white-space:pre-wrap}
+ul.check{list-style:none;padding-left:0}
+ul.check li{position:relative;padding:5px 8px 5px 30px;margin:0 0 4px;background:#f7f9fd;border-radius:6px;break-inside:avoid}
+ul.check li:before{content:"";position:absolute;left:9px;top:8px;width:12px;height:12px;border:2px solid #2f6fe0;border-radius:3px;background:#fff}
+ol.passos{list-style:none;padding-left:0;counter-reset:p}
+ol.passos li{counter-increment:p;position:relative;padding:6px 10px 6px 42px;margin:0 0 6px;background:#f7f9fd;
+  border-radius:8px;break-inside:avoid}
+ol.passos li:before{content:counter(p);position:absolute;left:10px;top:6px;width:22px;height:22px;border-radius:6px;
+  background:#0b2350;color:#fff;font-weight:900;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:9.3pt;break-inside:avoid}
+th{background:#0b2350;color:#fff;text-align:left;padding:6px 9px;font-weight:700}
+td{padding:6px 9px;border-bottom:1px solid #e2ebfb;vertical-align:top}
+tr:nth-child(even) td{background:#f7f9fd}
+.fontes{font-size:8.5pt;color:#4a5b7c}
+.fontes li{margin-bottom:3px}
+.rodape{position:fixed;bottom:-12mm;left:0;right:0;font-size:7.5pt;color:#7d8daa;display:flex;justify-content:space-between;
+  border-top:1px solid #e2ebfb;padding-top:4px}
+.fim{margin-top:16px;background:#0b2350;color:#fff;border-radius:10px;padding:12px 16px;display:flex;
+  justify-content:space-between;align-items:center;break-inside:avoid}
+.fim b{color:#7fb6ff}
+.fim .s{font-size:8.5pt;color:#c9dcff}
+.kitcapa{min-height:250mm;display:flex;flex-direction:column}
+.quebra{break-before:page;page-break-before:always}
+</style></head><body><div class="rodape"><span>Thiago Massicano · Advogado · @thiago.massicano</span><span>Material informativo, sem caráter de consultoria</span></div><div class="capa"><div class="txt"><div class="kick">@thiago.massicano · IA na advocacia</div><h1>O juiz quer saber se você usou IA</h1><p class="sub">Guia da declaração de uso de IA na Justiça Federal da 3ª Região, com modelos prontos para copiar</p></div><div class="foto" style="background-image:url('file:///C:/Users/Dr.Thiago/OneDrive/Instagram%20-%20IA%20na%20Advocacia/Fotos/08-sueter-maos-no-queixo-sorrindo.jpg')"></div><div class="barra"></div></div><div class="meta"><div class="bloco"><div class="rot">Fundamentado em</div><span class="chip">TRF3, Resolução PRES 839/2026, arts. 1º a 5º</span><span class="chip">Recomendação CFOAB 001/2024, itens 3 e 4</span><span class="chip">CPC, arts. 5º, 6º e 77, I</span><span class="chip">Estatuto da OAB, art. 32</span></div><div class="bloco"><div class="rot">Neste material</div><ol class="sum"><li><b>01</b>Por que importa</li><li><b>02</b>O que a declaração deve conter</li><li><b>03</b>Antes de declarar</li><li><b>04</b>Modelos para copiar</li><li><b>05</b>Se o juiz mencionar a resolução</li></ol></div></div><h2><span class="n">1</span>Por que importa</h2>
+<table><tr><th>O fato</th><th>A fonte</th></tr><tr><td>O presidente do TRF3 assinou, em 2 de junho de 2026, a Resolução PRES 839, que orienta e recomenda sobre o uso de ferramentas de IA generativa</td><td>TRF3, Resolução PRES 839/2026</td></tr><tr><td>Os magistrados da Justiça Federal da 3ª Região (São Paulo e Mato Grosso do Sul) podem convidar advogados, membros do Ministério Público e peritos a declarar, nas peças, se usaram IA generativa</td><td>idem, art. 1º</td></tr><tr><td>O juiz pode mencionar essa recomendação em mandados, intimações e editais</td><td>idem, art. 4º</td></tr><tr><td>A recomendação vale também para o outro lado: juízes e desembargadores devem declarar quando usarem IA generativa diferente da oficial do tribunal</td><td>idem, art. 5º</td></tr></table>
+<div class="call fund"><div class="ic">§</div><div class="lb">Fundamento</div>A resolução se apoia na Resolução CNJ 615/2025, na Recomendação CFOAB 001/2024 e nos princípios da boa-fé processual, da transparência, da cooperação e da segurança jurídica, e cita expressamente o risco de "alucinações de dados ou citações jurisprudenciais inexistentes" (Resolução PRES 839/2026, considerandos).</div>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Atenção</div>A declaração é voluntária. "A ausência da declaração de uso ou a opção por não a fazer não constituirá óbice ao regular processamento do feito, tampouco poderá justificar qualquer tipo de sanção processual ou administrativa" (art. 3º, parágrafo único).</div>
+<h2><span class="n">2</span>O que a declaração deve conter</h2>
+<table><tr><th>Diretriz (art. 2º)</th><th>Como cumprir na prática</th></tr><tr><td>I. Indicação expressa do uso ou do não uso da tecnologia</td><td>Uma frase objetiva: "foi utilizada" ou "não foi utilizada"</td></tr><tr><td>II. Especificação, sempre que possível, da ferramenta ou do modelo</td><td>Nome da ferramenta (por exemplo, o assistente de IA contratado pelo escritório), sem propaganda</td></tr><tr><td>III. Delimitação dos trechos ou capítulos que tiveram auxílio da IA, na formatação ou na geração de conteúdo</td><td>Indique os capítulos (por exemplo, "revisão gramatical e estrutura dos tópicos II e III")</td></tr></table>
+<div class="call dica"><div class="ic">✓</div><div class="lb">Na prática</div>Declarar não transfere responsabilidade para a ferramenta. O advogado responde pelos atos que pratica no exercício profissional (Estatuto da OAB, art. 32) e tem o dever de expor os fatos conforme a verdade (CPC, art. 77, I). A declaração só tem valor se vier junto com a revisão humana.</div>
+<h2><span class="n">3</span>Antes de declarar</h2>
+<ul class="check">
+<li>Li a peça inteira depois da última versão gerada com IA.</li>
+<li>Toda lei, súmula e julgado citados foram conferidos na fonte oficial (Planalto e site do tribunal).</li>
+<li>Os fatos, datas e valores foram conferidos com os documentos do cliente.</li>
+<li>Nenhum dado do cliente foi colado em ferramenta sem garantia de sigilo e de não uso para treinamento (Recomendação CFOAB 001/2024, itens 2.1 e 2.2).</li>
+<li>O cliente foi informado, por escrito, do uso de IA no serviço (Recomendação CFOAB 001/2024, itens 4.1 e 4.2.1).</li>
+<li>Sei apontar quais capítulos tiveram auxílio da IA e qual foi esse auxílio.</li>
+<li>A declaração está no fim da peça, antes do fecho, e não no meio dos argumentos.</li>
+<li>Nenhum texto oculto, comentário ou resto de prompt ficou no PDF (Ctrl+A para conferir).</li>
+</ul>
+<h2><span class="n">4</span>Modelos para copiar</h2>
+<div class="prompt"><div class="lb">Modelo · Peça elaborada com auxílio de IA</div><pre>DECLARAÇÃO DE USO DE INTELIGÊNCIA ARTIFICIAL
+(Resolução PRES TRF3 nº 839/2026, arts. 1º e 2º)
+
+O subscritor declara que, na elaboração desta manifestação, utilizou
+ferramenta de inteligência artificial generativa ([nome da ferramenta
+ou do modelo]) exclusivamente como apoio na [revisão gramatical /
+organização dos tópicos / pesquisa preliminar], nos capítulos
+[indicar]. Todo o conteúdo foi revisado pelo advogado subscritor, e
+as normas e os precedentes citados foram conferidos nas fontes
+oficiais.</pre></div>
+<div class="prompt"><div class="lb">Modelo · Peça elaborada sem IA</div><pre>DECLARAÇÃO DE USO DE INTELIGÊNCIA ARTIFICIAL
+(Resolução PRES TRF3 nº 839/2026, art. 2º, I)
+
+O subscritor declara que não utilizou ferramentas de inteligência
+artificial generativa na elaboração desta manifestação.</pre></div>
+<div class="call alerta"><div class="ic">!</div><div class="lb">Erro comum</div>Declarar de forma genérica ("esta peça pode ter usado IA") ou exagerar o uso para parecer moderno. A declaração precisa ser verdadeira e específica, porque todos que participam do processo devem agir de acordo com a boa-fé e cooperar entre si (CPC, arts. 5º e 6º).</div>
+<h2><span class="n">5</span>Se o juiz mencionar a resolução</h2>
+<table><tr><th>Situação</th><th>O que fazer</th></tr><tr><td>Intimação com menção à Resolução PRES 839/2026 (art. 4º)</td><td>Trata-se de convite pedagógico. Decida com o cliente se vai declarar e, se declarar, siga o art. 2º</td></tr><tr><td>Peça já protocolada sem declaração</td><td>Não há sanção pela ausência (art. 3º, parágrafo único). Se quiser, junte a declaração na próxima manifestação</td></tr><tr><td>Decisão que parece feita com IA externa, sem declaração</td><td>O art. 5º recomenda que o magistrado declare o uso de IA diferente da oficial. Use o ponto com prudência e ataque o vício concreto da decisão, não a ferramenta</td></tr><tr><td>Processo em outro tribunal</td><td>A Resolução PRES 839/2026 vale para a Justiça Federal da 3ª Região. Confira se o seu tribunal tem ato próprio antes de citar</td></tr></table>
+<h2>Fontes</h2><div class="fontes">
+<!--fontes-->
+<ul>
+<li>TRF3, Resolução PRES 839, de 2 de junho de 2026 (texto oficial): <a href="https://web.trf3.jus.br/atos-normativos/atos-normativos-dir/Presid%C3%AAncia/Resolu%C3%A7%C3%B5es/2026/Resolu%C3%A7%C3%A3o0839.htm">https://web.trf3.jus.br/atos-normativos/atos-normativos-dir/Presid%C3%AAncia/Resolu%C3%A7%C3%B5es/2026/Resolu%C3%A7%C3%A3o0839.htm</a></li>
+<li>TRF3, "TRF3 recomenda transparência sobre uso de inteligência artificial em processos judiciais", 08/06/2026: <a href="https://web.trf3.jus.br/noticias/Noticiar/ExibirNoticia/444833-trf3-recomenda-transparencia-sobre-uso-de-inteligencia">https://web.trf3.jus.br/noticias/Noticiar/ExibirNoticia/444833-trf3-recomenda-transparencia-sobre-uso-de-inteligencia</a></li>
+<li>Resolução CNJ 615/2025 (vigente, com alterações): <a href="https://atos.cnj.jus.br/atos/detalhar/6001">https://atos.cnj.jus.br/atos/detalhar/6001</a></li>
+<li>Recomendação CFOAB 001/2024 (DEOAB, 14/11/2024): <a href="https://diario.oab.org.br/pages/materia/842347">https://diario.oab.org.br/pages/materia/842347</a></li>
+<li>Código de Processo Civil (Lei 13.105/2015), arts. 5º, 6º e 77: <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm">https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm</a></li>
+<li>Estatuto da Advocacia e da OAB (Lei 8.906/1994), art. 32: <a href="https://www.planalto.gov.br/ccivil_03/leis/l8906.htm">https://www.planalto.gov.br/ccivil_03/leis/l8906.htm</a></li>
+</ul>
+<p>Material informativo, sem caráter de consultoria.</p></div><div class="fim"><div><b>Gostou?</b> Salve este PDF e compartilhe com um colega.<div class="s">Mais conteúdo prático de IA na advocacia em @thiago.massicano</div></div><div class="s">Material informativo,<br>sem caráter de consultoria.</div></div></body></html>
