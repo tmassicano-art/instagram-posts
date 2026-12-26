@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## Recado escondido para a IA do tribunal
+Checklist para varrer o PDF antes de protocolar e não levar aos autos um comando oculto (prompt injection): os 7 esconderijos segundo o CNJ, 11 conferências, pedido de varredura para a IA e o que fazer se o problema aparecer (CNJ, Manifestação Técnica CNIAJ 1/2026; CPC, arts. 77, 80 e 81; Estatuto da OAB, art. 32).
+👉 [Abrir o material](26-checklist-comando-oculto-no-pdf.md)
+
 ## Citação falsa da IA vira multa na causa
 10 conferências antes de protocolar uma peça feita com IA: julgados, lei e doutrina, fatos e documentos (CPC, arts. 77, 80 e 81; Lei 8.906/1994, art. 32).
 👉 [Abrir o material](18-10-conferencias-antes-de-protocolar.md)

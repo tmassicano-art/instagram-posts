@@ -1,0 +1,161 @@
+{
+  "etiqueta": "CURIOSIDADES NO DIREITO  #04",
+  "audio": "/tmp/claude-0/-home-claude-instagram-posts/27f445a4-9b1c-5eb2-92d9-ef36e01ccdd0/scratchpad/ep04/fast.wav",
+  "saida_sem_audio": "/tmp/claude-0/-home-claude-instagram-posts/27f445a4-9b1c-5eb2-92d9-ef36e01ccdd0/scratchpad/ep04/ep04_video.mp4",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 7.45,
+      "linhas": [
+        {
+          "texto": "Recado oculto para a IA"
+        },
+        {
+          "texto": "MULTA DE 10% NO STJ",
+          "destaque": true
+        }
+      ],
+      "fala": "Esconder um recado para a IA do tribunal em letra branca já rendeu multa de dez por cento no STJ."
+    },
+    {
+      "inicio": 7.45,
+      "fim": 16.55,
+      "linhas": [
+        {
+          "texto": "CNJ, Manifestação Técnica CNIAJ 1/2026"
+        },
+        {
+          "texto": "CERTIFICADO NOS AUTOS",
+          "destaque": true
+        },
+        {
+          "texto": "e punido como má-fé"
+        }
+      ],
+      "fala": "O CNJ orienta os tribunais a certificar nos autos o texto oculto, e o juiz pune isso como litigância de má-fé."
+    },
+    {
+      "inicio": 16.55,
+      "fim": 25.55,
+      "linhas": [
+        {
+          "texto": "Ctrl+A, comentários e metadados"
+        },
+        {
+          "texto": "VARRA O PDF ANTES",
+          "destaque": true
+        }
+      ],
+      "fala": "Antes de protocolar, aperte Ctrl A no PDF e confira comentários, metadados e todo modelo que você baixou."
+    },
+    {
+      "inicio": 25.55,
+      "fim": 30.37,
+      "linhas": [
+        {
+          "texto": "Comenta aqui"
+        },
+        {
+          "texto": "CHECKLIST",
+          "destaque": true
+        },
+        {
+          "texto": "e salva esse vídeo"
+        }
+      ],
+      "fala": "Comenta aqui CHECKLIST e salva esse vídeo que eu vou te mandar um guia oficial."
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.1,
+      "fim": 1.13,
+      "texto": "Esconder um recado"
+    },
+    {
+      "inicio": 1.13,
+      "fim": 2.46,
+      "texto": "para a IA do tribunal"
+    },
+    {
+      "inicio": 2.46,
+      "fim": 3.4,
+      "texto": "em letra branca"
+    },
+    {
+      "inicio": 3.6,
+      "fim": 4.55,
+      "texto": "já rendeu multa"
+    },
+    {
+      "inicio": 4.55,
+      "fim": 6.45,
+      "texto": "de dez por cento no STJ"
+    },
+    {
+      "inicio": 7.5,
+      "fim": 9.57,
+      "texto": "O CNJ orienta os tribunais"
+    },
+    {
+      "inicio": 9.57,
+      "fim": 11.07,
+      "texto": "a certificar nos autos"
+    },
+    {
+      "inicio": 11.07,
+      "fim": 12.76,
+      "texto": "o texto oculto, e o juiz"
+    },
+    {
+      "inicio": 12.76,
+      "fim": 13.89,
+      "texto": "pune isso como"
+    },
+    {
+      "inicio": 13.89,
+      "fim": 15.4,
+      "texto": "litigância de má-fé"
+    },
+    {
+      "inicio": 16.6,
+      "fim": 18.0,
+      "texto": "Antes de protocolar,"
+    },
+    {
+      "inicio": 18.0,
+      "fim": 20.0,
+      "texto": "aperte Ctrl A no PDF"
+    },
+    {
+      "inicio": 20.0,
+      "fim": 21.6,
+      "texto": "e confira comentários,"
+    },
+    {
+      "inicio": 21.6,
+      "fim": 23.6,
+      "texto": "metadados e todo modelo"
+    },
+    {
+      "inicio": 23.6,
+      "fim": 24.8,
+      "texto": "que você baixou"
+    },
+    {
+      "inicio": 25.6,
+      "fim": 26.89,
+      "texto": "Comenta aqui CHECKLIST"
+    },
+    {
+      "inicio": 26.89,
+      "fim": 28.18,
+      "texto": "e salva esse vídeo"
+    },
+    {
+      "inicio": 28.18,
+      "fim": 30.37,
+      "texto": "que eu vou te mandar um guia oficial"
+    }
+  ]
+}
