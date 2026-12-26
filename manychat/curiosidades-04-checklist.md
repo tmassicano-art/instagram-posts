@@ -1,14 +1,14 @@
 # ManyChat: automação do Reel "Curiosidades no Direito #04"
 
 Reel "Recado escondido para a IA do tribunal" (vídeo em `2026-W52/95/video.mp4`). Palavra-chave do CTA: **CHECKLIST**.
-Preencha a data e o media id depois da publicação.
+Publicado em 26/12/2026 (Instagram, media id 18367268296218087).
 
 ## Configuração (Automation › New Automation › Instagram)
 
 | Campo | Valor |
 |---|---|
 | Gatilho | User comments on your Post or Reel |
-| Post ou Reel | Specific post: o Reel "Curiosidades no Direito #04" |
+| Post ou Reel | Specific post: o Reel "Curiosidades no Direito #04" (publicado em 26/12/2026) |
 | Palavras-chave | Contém: `CHECKLIST`, `Checklist`, `checklist` (marque também a variação sem diferença de maiúsculas, se a conta tiver essa opção) |
 | Responder ao comentário publicamente | Ativado, com as 3 variações abaixo |
 | Mensagem no Direct | Texto e botão abaixo |
