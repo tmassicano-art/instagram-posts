@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## Prazos voltam em 21/01: a IA organiza janeiro agora
+Kit Janeiro: 5 pedidos à IA prontos para copiar, cuidados antes de colar dados e conferência de prazos para a volta do recesso (CPC, arts. 219, 220 e 224; LGPD, arts. 6º, III, e 46).
+👉 [Abrir o material](06-kit-janeiro-ia-na-volta-do-recesso.md)
+
 ## Recado escondido para a IA do tribunal
 Checklist para varrer o PDF antes de protocolar e não levar aos autos um comando oculto (prompt injection): os 7 esconderijos segundo o CNJ, 11 conferências, pedido de varredura para a IA e o que fazer se o problema aparecer (CNJ, Manifestação Técnica CNIAJ 1/2026; CPC, arts. 77, 80 e 81; Estatuto da OAB, art. 32).
 👉 [Abrir o material](26-checklist-comando-oculto-no-pdf.md)
