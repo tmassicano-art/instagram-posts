@@ -1,0 +1,151 @@
+{
+  "etiqueta": "CURIOSIDADES NO DIREITO  #05",
+  "audio": "/tmp/claude-0/-home-claude-instagram-posts/e57ab5f6-6d3a-5b5c-a0a5-09cbb8380b0b/scratchpad/ep05/fast.wav",
+  "saida_sem_audio": "/tmp/claude-0/-home-claude-instagram-posts/e57ab5f6-6d3a-5b5c-a0a5-09cbb8380b0b/scratchpad/ep05/ep05_video.mp4",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 7.75,
+      "linhas": [
+        {
+          "texto": "Estagiário usou IA na peça"
+        },
+        {
+          "texto": "QUEM RESPONDE É VOCÊ",
+          "destaque": true
+        }
+      ],
+      "fala": "Seu estagiário fez a peça com IA e errou a citação? Quem responde é você."
+    },
+    {
+      "inicio": 7.75,
+      "fim": 22.51,
+      "linhas": [
+        {
+          "texto": "Estatuto da OAB, art. 3º, § 2º"
+        },
+        {
+          "texto": "SÓCIO SUPERVISIONA A IA",
+          "destaque": true
+        },
+        {
+          "texto": "diretriz do TED da OAB SP"
+        }
+      ],
+      "fala": "Pelo Estatuto da OAB, o estagiário atua sob a sua responsabilidade, e o TED da OAB SP exige que o sócio supervisione o uso de IA pela equipe."
+    },
+    {
+      "inicio": 22.51,
+      "fim": 31.61,
+      "linhas": [
+        {
+          "texto": "Ferramentas autorizadas por escrito"
+        },
+        {
+          "texto": "LEIA TUDO ANTES DE ASSINAR",
+          "destaque": true
+        }
+      ],
+      "fala": "Defina por escrito quais ferramentas a equipe pode usar e leia a peça inteira antes de assinar."
+    },
+    {
+      "inicio": 31.61,
+      "fim": 37.0,
+      "linhas": [
+        {
+          "texto": "Comenta aqui"
+        },
+        {
+          "texto": "EQUIPE",
+          "destaque": true
+        },
+        {
+          "texto": "e salva esse vídeo"
+        }
+      ],
+      "fala": "Comenta aqui EQUIPE e salva esse vídeo que eu vou te mandar um guia oficial."
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.1,
+      "fim": 2.75,
+      "texto": "Seu estagiário fez a peça"
+    },
+    {
+      "inicio": 2.75,
+      "fim": 5.41,
+      "texto": "com IA e errou a citação?"
+    },
+    {
+      "inicio": 5.41,
+      "fim": 7.47,
+      "texto": "Quem responde é você."
+    },
+    {
+      "inicio": 7.97,
+      "fim": 10.16,
+      "texto": "Pelo Estatuto da OAB,"
+    },
+    {
+      "inicio": 10.16,
+      "fim": 12.08,
+      "texto": "o estagiário atua"
+    },
+    {
+      "inicio": 12.08,
+      "fim": 14.83,
+      "texto": "sob a sua responsabilidade,"
+    },
+    {
+      "inicio": 14.83,
+      "fim": 17.02,
+      "texto": "e o TED da OAB SP exige"
+    },
+    {
+      "inicio": 17.02,
+      "fim": 19.49,
+      "texto": "que o sócio supervisione"
+    },
+    {
+      "inicio": 19.49,
+      "fim": 22.23,
+      "texto": "o uso de IA pela equipe."
+    },
+    {
+      "inicio": 22.72,
+      "fim": 24.5,
+      "texto": "Defina por escrito"
+    },
+    {
+      "inicio": 24.5,
+      "fim": 27.8,
+      "texto": "quais ferramentas a equipe pode usar"
+    },
+    {
+      "inicio": 27.8,
+      "fim": 29.83,
+      "texto": "e leia a peça inteira"
+    },
+    {
+      "inicio": 29.83,
+      "fim": 31.35,
+      "texto": "antes de assinar."
+    },
+    {
+      "inicio": 31.82,
+      "fim": 33.38,
+      "texto": "Comenta aqui EQUIPE"
+    },
+    {
+      "inicio": 33.38,
+      "fim": 34.75,
+      "texto": "e salva esse vídeo"
+    },
+    {
+      "inicio": 34.75,
+      "fim": 36.9,
+      "texto": "que eu vou te mandar um guia oficial"
+    }
+  ]
+}

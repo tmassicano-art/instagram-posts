@@ -4,6 +4,10 @@ IA na advocacia, com ética. Material informativo, sem caráter de consultoria. 
 
 <!-- NOVOS MATERIAIS ENTRAM AQUI, NO TOPO -->
 
+## IA na equipe: quem assina responde
+Book do escritório para o uso de IA pela equipe: responsabilidades de sócio, advogado, associado, estagiário e assistente, checklist do supervisor, minuta do termo de responsabilidade pelo uso de IA, fichas por função e mensagem pronta para a equipe (Recomendação CFOAB 001/2024, item 3.6; Estatuto da OAB, arts. 3º, § 2º, e 32; TED OAB SP).
+👉 [Abrir o material](27-checklist-ia-na-equipe.md) · [PDF](27-checklist-ia-na-equipe.pdf)
+
 ## Prazos voltam em 21/01: a IA organiza janeiro agora
 Kit Janeiro: 5 pedidos à IA prontos para copiar, cuidados antes de colar dados e conferência de prazos para a volta do recesso (CPC, arts. 219, 220 e 224; LGPD, arts. 6º, III, e 46).
 👉 [Abrir o material](06-kit-janeiro-ia-na-volta-do-recesso.md)
