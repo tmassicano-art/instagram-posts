@@ -1,14 +1,14 @@
 # ManyChat: automação do Reel "Curiosidades no Direito #05"
 
 Reel "IA na equipe: quem assina responde" (vídeo em `2026-W53/91/video.mp4`). Palavra-chave do CTA: **EQUIPE**.
-Publicação: preencher a data e o media id depois de publicar.
+Publicado em 01/01/2027 (Instagram, media id 18095016233265045).
 
 ## Configuração (Automation › New Automation › Instagram)
 
 | Campo | Valor |
 |---|---|
 | Gatilho | User comments on your Post or Reel |
-| Post ou Reel | Specific post: o Reel "Curiosidades no Direito #05" |
+| Post ou Reel | Specific post: o Reel "Curiosidades no Direito #05" (publicado em 01/01/2027) |
 | Palavras-chave | Contém: `EQUIPE`, `Equipe`, `equipe` (marque também a variação sem diferença de maiúsculas, se a conta tiver essa opção) |
 | Responder ao comentário publicamente | Ativado, com as 3 variações abaixo |
 | Mensagem no Direct | Texto e botões abaixo |
